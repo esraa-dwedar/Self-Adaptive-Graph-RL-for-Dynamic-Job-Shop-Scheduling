@@ -1,0 +1,25 @@
+# GNN WITHOUT RL: supervised imitation of CP-SAT schedules (same encoder as ppo_gnn)
+name: imitation_gnn
+seed: 0
+device: auto
+env:
+  train_sizes: [[6, 6], [8, 8]]
+  val_sizes:   [[6, 6], [10, 10]]
+  noise: 0.0
+model:
+  encoder: gnn
+  hidden: 64
+  layers: 3
+  use_machine_edges: true
+imitation:
+  n_instances: 300        # CP-SAT-labelled training instances
+  cpsat_time: 5           # seconds per instance
+  cpsat_workers: 1
+  parallel_jobs: 4        # instances solved in parallel
+  epochs: 30
+  minibatch: 256
+  lr: 0.0005
+eval:
+  every: 1
+  n_val: 20
+  val_seed: 10000

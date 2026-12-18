@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jssp-graph-rl"
+version = "0.1.0"
+description = "Graph neural network + masked PPO for (dynamic) job-shop scheduling"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24", "torch>=2.1", "gymnasium>=0.29", "ortools>=9.8",
+    "pyyaml>=6.0", "pandas>=2.0", "matplotlib>=3.7","tabulate>=0.9",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "tensorboard>=2.14"]
+
+[tool.setuptools.packages.find]
+include = ["jssp_rl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
