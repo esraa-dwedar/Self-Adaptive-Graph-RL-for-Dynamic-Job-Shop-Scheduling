@@ -70,3 +70,20 @@ def test_ppo_smoke_run(tmp_path):
     tr.train()
     assert (tmp_path / "best.pt").exists() and (tmp_path / "last.pt").exists()
     assert (tmp_path / "metrics.csv").exists()
+
+
+def test_reduced_feature_set_and_backward_compat():
+    from jssp_rl.env import FEATURE_SETS
+    inst = load_set("random:4x4:1:3")[0]
+    full = JobShopEnv(instance=inst).reset(seed=0)[0]
+    red = JobShopEnv(instance=inst, feature_set="reduced").reset(seed=0)[0]
+    assert full["x"].shape[1] == 9 and red["x"].shape[1] == 7
+    assert np.array_equal(red["x"], full["x"][:, FEATURE_SETS["reduced"]])
+    # a cfg without "feature_set" (all checkpoints from the main experiment) must still mean "full"
+    old = build_policy({"encoder": "gnn", "hidden": 16, "layers": 2})
+    assert old.feature_set == "full"
+    old(collate([full]))
+    new = build_policy({"encoder": "mlp", "hidden": 16, "layers": 2, "feature_set": "reduced"})
+    new(collate([red]))
+    res, _ = rollout(new, [inst], "cpu", greedy=True)   # rollout must build envs with the model's feature set
+    assert res[0]["feasible"]

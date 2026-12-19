@@ -36,6 +36,18 @@ from .instances import JSSPInstance
 
 N_FEATURES = 9
 N_EDGE_TYPES = 3
+# Feature sets (indices into FEATURE_NAMES). "full" is the main experiment (default, unchanged).
+# "reduced" drops the two *structural aggregates* that message passing could in principle recompute
+# from the scheduled flag + processing times (job_remaining_work, machine_remaining_work). The timing
+# features (est. completion, machine free time, job ready time) are kept: they depend on the schedule
+# built so far and cannot be recovered from the static graph, so dropping them would make the task
+# partially unobservable for every model.
+FEATURE_SETS = {"full": [0, 1, 2, 3, 4, 5, 6, 7, 8], "reduced": [0, 1, 2, 3, 6, 7, 8]}
+
+
+def feature_dim(feature_set: str = "full") -> int:
+    return len(FEATURE_SETS[feature_set])
+
 EDGE_FWD, EDGE_BWD, EDGE_MACH = 0, 1, 2
 FEATURE_NAMES = [
     "scheduled", "eligible", "proc_time/pmax", "est_completion/L0", "job_remaining_work/L0",
@@ -66,7 +78,9 @@ class JobShopEnv(gym.Env):
 
     def __init__(self, instance: JSSPInstance | None = None,
                  sampler: Callable[[np.random.Generator], JSSPInstance] | None = None,
-                 noise: float = 0.0):
+                 noise: float = 0.0, feature_set: str = "full"):
+        self.feature_set = feature_set
+        self.feature_idx = FEATURE_SETS[feature_set]
         self.fixed_instance = instance
         self.sampler = sampler
         self.noise = float(noise)
@@ -180,7 +194,7 @@ class JobShopEnv(gym.Env):
             k_idx / M,
             self.mach_ready[self.machines] / L0,
             np.broadcast_to(self.job_ready[:, None], (J, M)) / L0,
-        ], axis=-1).reshape(J * M, N_FEATURES).astype(np.float32)
+        ], axis=-1).reshape(J * M, N_FEATURES)[:, self.feature_idx].astype(np.float32)
         elig_nodes = np.arange(J) * M + np.minimum(self.next_op, M - 1)
         return {"x": feats, "edge_index": self.edge_index, "edge_type": self.edge_type,
                 "eligible_nodes": elig_nodes.astype(np.int64), "mask": self.mask.copy()}

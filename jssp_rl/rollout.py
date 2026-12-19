@@ -24,7 +24,7 @@ def rollout(model, instances: list[JSSPInstance], device, greedy: bool = True, n
     """
     was_training = model.training
     model.eval()
-    envs = [JobShopEnv(noise=noise) for _ in instances]
+    envs = [JobShopEnv(noise=noise, feature_set=getattr(model, "feature_set", "full")) for _ in instances]
     obs = [env.reset(seed=seed + i, options={"instance": inst})[0]
            for i, (env, inst) in enumerate(zip(envs, instances))]
     traj = [dict(obs=[], act=[], logp=[], val=[], rew=[]) for _ in instances]

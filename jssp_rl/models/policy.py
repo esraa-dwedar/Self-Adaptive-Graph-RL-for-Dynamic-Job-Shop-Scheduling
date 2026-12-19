@@ -14,7 +14,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from ..env import EDGE_MACH, N_EDGE_TYPES, N_FEATURES
+from ..env import EDGE_MACH, N_EDGE_TYPES, feature_dim
 from .batching import GraphBatch
 
 
@@ -49,8 +49,10 @@ class RelGNNLayer(nn.Module):
 
 class ActorCritic(nn.Module):
     def __init__(self, encoder: str = "gnn", hidden: int = 64, layers: int = 3,
-                 use_machine_edges: bool = True, in_dim: int = N_FEATURES):
+                 use_machine_edges: bool = True, feature_set: str = "full"):
         super().__init__()
+        self.feature_set = feature_set
+        in_dim = feature_dim(feature_set)
         assert encoder in ("gnn", "mlp")
         self.encoder_kind, self.use_machine_edges = encoder, use_machine_edges
         self.inp = nn.Sequential(nn.Linear(in_dim, hidden), nn.ReLU())
@@ -100,4 +102,5 @@ class ActorCritic(nn.Module):
 
 def build_policy(cfg: dict) -> ActorCritic:
     return ActorCritic(encoder=cfg.get("encoder", "gnn"), hidden=cfg.get("hidden", 64),
-                       layers=cfg.get("layers", 3), use_machine_edges=cfg.get("use_machine_edges", True))
+                       layers=cfg.get("layers", 3), use_machine_edges=cfg.get("use_machine_edges", True),
+                       feature_set=cfg.get("feature_set", "full"))
