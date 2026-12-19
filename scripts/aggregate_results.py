@@ -32,7 +32,7 @@ def main():
             row = {"set": setname, "noise": noise, "method": method, "n_seeds": per_seed.shape[0],
                    "makespan": g.makespan.mean(), "ratio_to_L0": per_seed.ratio.mean(),
                    "ratio_std_seeds": per_seed.ratio.std(ddof=1) if len(per_seed) > 1 else np.nan,
-                   "feasible_rate": g.feasible.mean(), "runtime_ms": 1000 * g.runtime.mean()}
+                   "feasible_rate": g.feasible.mean(), "runtime_ms": 1000 * g.runtime.median()}
             if "gap" in per_seed:
                 row["gap_%"] = per_seed.gap.mean()
                 row["gap_std_seeds"] = per_seed.gap.std(ddof=1) if len(per_seed) > 1 else np.nan

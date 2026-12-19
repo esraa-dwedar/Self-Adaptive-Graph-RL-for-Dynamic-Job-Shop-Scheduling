@@ -1,0 +1,1116 @@
+== 1. training (identical budget for every learned method) ==
+[update    1] train 2.3724  val   ent 1.907  2s
+[update   10] train 1.8601  val 1.5606  ent 1.771  14s
+[update   20] train 1.6545  val 1.377  ent 1.763  26s
+[update   30] train 1.4356  val 1.3639  ent 1.538  37s
+[update   40] train 1.4281  val 1.3714  ent 1.247  49s
+[update   50] train 1.5225  val 1.3651  ent 1.369  60s
+[update   60] train 1.4856  val 1.3643  ent 1.301  72s
+[update   70] train 1.4042  val 1.3657  ent 1.204  83s
+[update   80] train 1.4307  val 1.371  ent 1.162  95s
+[update   90] train 1.3747  val 1.362  ent 1.205  107s
+[update  100] train 1.4435  val 1.3526  ent 1.101  119s
+[update  110] train 1.4592  val 1.3646  ent 1.140  131s
+[update  120] train 1.3857  val 1.363  ent 0.967  143s
+[update  130] train 1.4414  val 1.3737  ent 0.929  154s
+[update  140] train 1.4323  val 1.3698  ent 0.921  167s
+[update  150] train 1.3331  val 1.3759  ent 0.935  184s
+[update  160] train 1.4614  val 1.3747  ent 0.958  200s
+[update  170] train 1.3748  val 1.3868  ent 0.824  216s
+[update  180] train 1.3805  val 1.3863  ent 0.771  232s
+[update  190] train 1.3589  val 1.3811  ent 0.879  249s
+[update  200] train 1.3921  val 1.3779  ent 0.749  264s
+[update  210] train 1.3785  val 1.3885  ent 0.747  280s
+[update  220] train 1.3797  val 1.3804  ent 0.834  298s
+[update  230] train 1.3280  val 1.3681  ent 0.725  313s
+[update  240] train 1.3517  val 1.3724  ent 0.676  330s
+[update  250] train 1.4241  val 1.373  ent 0.769  347s
+[update  260] train 1.3613  val 1.3778  ent 0.736  363s
+[update  270] train 1.3397  val 1.3686  ent 0.640  379s
+[update  280] train 1.3792  val 1.383  ent 0.728  395s
+[update  290] train 1.4275  val 1.3768  ent 0.731  411s
+[update  300] train 1.3397  val 1.3695  ent 0.696  428s
+[update  310] train 1.3431  val 1.3679  ent 0.720  444s
+[update  320] train 1.3631  val 1.3643  ent 0.663  460s
+[update  330] train 1.3863  val 1.3652  ent 0.751  476s
+[update  340] train 1.3797  val 1.3666  ent 0.835  493s
+[update  350] train 1.4143  val 1.3722  ent 0.786  509s
+[update  360] train 1.3900  val 1.3647  ent 0.774  525s
+[update  370] train 1.3730  val 1.3694  ent 0.785  541s
+[update  380] train 1.3449  val 1.3677  ent 0.681  557s
+[update  390] train 1.3610  val 1.363  ent 0.716  573s
+[update  400] train 1.4198  val 1.3709  ent 0.796  589s
+done. best validation makespan/L0 = 1.3526  -> runs\ppo_mlp\seed0/best.pt
+[update    1] train 2.4500  val   ent 1.915  4s
+[update   10] train 1.8266  val 1.4971  ent 1.879  28s
+[update   20] train 1.7485  val 1.4662  ent 1.685  53s
+[update   30] train 1.5161  val 1.4656  ent 1.423  79s
+[update   40] train 1.4219  val 1.4602  ent 1.117  103s
+[update   50] train 1.5333  val 1.4387  ent 1.291  128s
+[update   60] train 1.4538  val 1.4064  ent 1.234  154s
+[update   70] train 1.4242  val 1.43  ent 1.165  180s
+[update   80] train 1.4526  val 1.4098  ent 1.155  205s
+[update   90] train 1.4449  val 1.3926  ent 1.214  231s
+[update  100] train 1.4686  val 1.3722  ent 1.118  255s
+[update  110] train 1.4783  val 1.3762  ent 1.181  281s
+[update  120] train 1.4494  val 1.3743  ent 1.091  305s
+[update  130] train 1.4684  val 1.3884  ent 1.030  329s
+[update  140] train 1.4881  val 1.3751  ent 1.069  353s
+[update  150] train 1.3571  val 1.3689  ent 1.096  379s
+[update  160] train 1.4917  val 1.3683  ent 1.176  406s
+[update  170] train 1.4299  val 1.385  ent 1.005  430s
+[update  180] train 1.4108  val 1.3764  ent 0.931  455s
+[update  190] train 1.3974  val 1.3735  ent 0.975  480s
+[update  200] train 1.3785  val 1.3684  ent 0.854  504s
+[update  210] train 1.3881  val 1.3676  ent 0.898  529s
+[update  220] train 1.3661  val 1.3766  ent 1.063  553s
+[update  230] train 1.3720  val 1.3659  ent 0.940  577s
+[update  240] train 1.3920  val 1.377  ent 0.885  603s
+[update  250] train 1.4288  val 1.3695  ent 1.026  631s
+[update  260] train 1.3918  val 1.3744  ent 0.960  656s
+[update  270] train 1.3483  val 1.3732  ent 0.865  680s
+[update  280] train 1.3795  val 1.3608  ent 0.939  704s
+[update  290] train 1.4303  val 1.3505  ent 1.011  730s
+[update  300] train 1.3521  val 1.3649  ent 0.940  755s
+[update  310] train 1.3768  val 1.3586  ent 0.867  780s
+[update  320] train 1.3492  val 1.3646  ent 0.811  805s
+[update  330] train 1.3695  val 1.3595  ent 0.854  831s
+[update  340] train 1.3975  val 1.3676  ent 0.906  856s
+[update  350] train 1.3864  val 1.3848  ent 0.830  882s
+[update  360] train 1.3877  val 1.3722  ent 0.806  907s
+[update  370] train 1.3720  val 1.3528  ent 0.891  932s
+[update  380] train 1.3763  val 1.3669  ent 0.735  958s
+[update  390] train 1.3806  val 1.3546  ent 0.800  982s
+[update  400] train 1.4174  val 1.3636  ent 0.932  1007s
+done. best validation makespan/L0 = 1.3505  -> runs\ppo_gnn_no_machine_edges\seed0/best.pt
+Solving 300 instances with CP-SAT (5s each)...
+14720 (state, expert action) pairs
+[epoch   1] CE 1.5597  val 1.4608
+[epoch   2] CE 1.1191  val 1.3861
+[epoch   3] CE 1.0124  val 1.3927
+[epoch   4] CE 0.9796  val 1.3791
+[epoch   5] CE 0.9567  val 1.3804
+[epoch   6] CE 0.9530  val 1.3742
+[epoch   7] CE 0.9329  val 1.3845
+[epoch   8] CE 0.9322  val 1.3566
+[epoch   9] CE 0.9075  val 1.3638
+[epoch  10] CE 0.8971  val 1.3648
+[epoch  11] CE 0.8926  val 1.3626
+[epoch  12] CE 0.8854  val 1.3872
+[epoch  13] CE 0.8861  val 1.3809
+[epoch  14] CE 0.8702  val 1.3684
+[epoch  15] CE 0.8555  val 1.3726
+[epoch  16] CE 0.8562  val 1.3942
+[epoch  17] CE 0.8413  val 1.3580
+[epoch  18] CE 0.8374  val 1.3809
+[epoch  19] CE 0.8288  val 1.3687
+[epoch  20] CE 0.8244  val 1.3604
+[epoch  21] CE 0.8137  val 1.3791
+[epoch  22] CE 0.8154  val 1.3750
+[epoch  23] CE 0.8043  val 1.3827
+[epoch  24] CE 0.8029  val 1.3886
+[epoch  25] CE 0.8061  val 1.3651
+[epoch  26] CE 0.7902  val 1.3677
+[epoch  27] CE 0.7889  val 1.3573
+[epoch  28] CE 0.7834  val 1.3698
+[epoch  29] CE 0.7774  val 1.3520
+[epoch  30] CE 0.7758  val 1.3653
+done. best validation makespan/L0 = 1.3520
+[update    1] train 2.1586  val   ent 1.853  4s
+[update   10] train 1.6281  val 1.4419  ent 1.800  31s
+[update   20] train 1.5784  val 1.4441  ent 1.455  61s
+[update   30] train 1.4219  val 1.3929  ent 1.345  93s
+[update   40] train 1.4355  val 1.3737  ent 1.133  126s
+[update   50] train 1.4141  val 1.3855  ent 1.093  156s
+[update   60] train 1.3928  val 1.3915  ent 1.074  186s
+[update   70] train 1.4370  val 1.3906  ent 1.136  216s
+[update   80] train 1.4518  val 1.3821  ent 1.068  247s
+[update   90] train 1.4234  val 1.3891  ent 1.011  278s
+[update  100] train 1.3925  val 1.3794  ent 1.047  310s
+[update  110] train 1.4036  val 1.3924  ent 1.008  342s
+[update  120] train 1.4351  val 1.3916  ent 1.012  372s
+[update  130] train 1.4172  val 1.3815  ent 1.113  405s
+[update  140] train 1.4009  val 1.3902  ent 1.008  435s
+[update  150] train 1.4092  val 1.3884  ent 1.007  466s
+[update  160] train 1.3380  val 1.3686  ent 0.915  495s
+[update  170] train 1.3817  val 1.3627  ent 0.883  525s
+[update  180] train 1.3866  val 1.368  ent 0.949  556s
+[update  190] train 1.3851  val 1.3842  ent 1.025  587s
+[update  200] train 1.3997  val 1.3809  ent 0.989  618s
+[update  210] train 1.3733  val 1.3914  ent 0.961  649s
+[update  220] train 1.3877  val 1.3802  ent 0.880  677s
+[update  230] train 1.3571  val 1.3831  ent 0.905  708s
+[update  240] train 1.4638  val 1.3794  ent 1.038  738s
+[update  250] train 1.3823  val 1.3801  ent 0.933  769s
+[update  260] train 1.4008  val 1.3755  ent 0.898  798s
+[update  270] train 1.3840  val 1.3831  ent 1.075  830s
+[update  280] train 1.3952  val 1.3855  ent 0.956  861s
+[update  290] train 1.3827  val 1.3818  ent 0.970  895s
+[update  300] train 1.3791  val 1.3753  ent 0.901  929s
+[update  310] train 1.3507  val 1.3801  ent 0.737  960s
+[update  320] train 1.3895  val 1.3805  ent 0.989  993s
+[update  330] train 1.4008  val 1.3793  ent 0.908  1026s
+[update  340] train 1.3887  val 1.3903  ent 0.837  1061s
+[update  350] train 1.4125  val 1.3771  ent 0.914  1096s
+[update  360] train 1.3931  val 1.3822  ent 0.727  1132s
+[update  370] train 1.4010  val 1.3711  ent 0.825  1169s
+[update  380] train 1.4171  val 1.3608  ent 0.890  1205s
+[update  390] train 1.3235  val 1.3612  ent 0.839  1239s
+[update  400] train 1.3638  val 1.368  ent 0.876  1274s
+done. best validation makespan/L0 = 1.3608  -> runs\ppo_gnn\seed1/best.pt
+[update    1] train 2.1679  val   ent 1.849  3s
+[update   10] train 1.6470  val 1.4047  ent 1.858  23s
+[update   20] train 1.5834  val 1.3982  ent 1.570  45s
+[update   30] train 1.4476  val 1.3951  ent 1.436  67s
+[update   40] train 1.4744  val 1.3826  ent 1.347  89s
+[update   50] train 1.4349  val 1.3896  ent 1.258  111s
+[update   60] train 1.4085  val 1.3876  ent 1.178  132s
+[update   70] train 1.4117  val 1.3794  ent 1.203  152s
+[update   80] train 1.4528  val 1.369  ent 1.071  173s
+[update   90] train 1.4387  val 1.3666  ent 1.030  195s
+[update  100] train 1.3762  val 1.3685  ent 0.998  216s
+[update  110] train 1.3585  val 1.3669  ent 0.996  239s
+[update  120] train 1.4236  val 1.3716  ent 1.011  260s
+[update  130] train 1.3808  val 1.3779  ent 1.043  275s
+[update  140] train 1.3727  val 1.3601  ent 0.914  286s
+[update  150] train 1.3790  val 1.3618  ent 0.921  297s
+[update  160] train 1.3395  val 1.373  ent 0.952  308s
+[update  170] train 1.3619  val 1.3821  ent 0.861  319s
+[update  180] train 1.3870  val 1.3715  ent 0.784  330s
+[update  190] train 1.3911  val 1.3806  ent 0.828  342s
+[update  200] train 1.3962  val 1.3587  ent 0.830  353s
+[update  210] train 1.3547  val 1.3656  ent 0.700  364s
+[update  220] train 1.3813  val 1.3669  ent 0.669  375s
+[update  230] train 1.3671  val 1.3671  ent 0.694  386s
+[update  240] train 1.4285  val 1.366  ent 0.776  398s
+[update  250] train 1.3475  val 1.368  ent 0.745  409s
+[update  260] train 1.3626  val 1.3708  ent 0.694  420s
+[update  270] train 1.3573  val 1.3695  ent 0.820  431s
+[update  280] train 1.3835  val 1.3688  ent 0.760  442s
+[update  290] train 1.3605  val 1.354  ent 0.846  454s
+[update  300] train 1.3477  val 1.3512  ent 0.770  465s
+[update  310] train 1.3171  val 1.3431  ent 0.681  476s
+[update  320] train 1.3538  val 1.3528  ent 0.834  488s
+[update  330] train 1.3851  val 1.3534  ent 0.789  500s
+[update  340] train 1.3753  val 1.3582  ent 0.718  511s
+[update  350] train 1.3829  val 1.3637  ent 0.769  522s
+[update  360] train 1.3665  val 1.3619  ent 0.730  534s
+[update  370] train 1.3732  val 1.3616  ent 0.791  545s
+[update  380] train 1.3646  val 1.3559  ent 0.699  557s
+[update  390] train 1.3013  val 1.3551  ent 0.632  568s
+[update  400] train 1.3579  val 1.3603  ent 0.622  579s
+done. best validation makespan/L0 = 1.3431  -> runs\ppo_mlp\seed1/best.pt
+[update    1] train 2.1979  val   ent 1.851  2s
+[update   10] train 1.6557  val 1.4687  ent 1.836  19s
+[update   20] train 1.6448  val 1.4665  ent 1.621  37s
+[update   30] train 1.4968  val 1.4624  ent 1.397  55s
+[update   40] train 1.5586  val 1.4487  ent 1.357  75s
+[update   50] train 1.5463  val 1.4181  ent 1.306  94s
+[update   60] train 1.4225  val 1.4232  ent 1.151  112s
+[update   70] train 1.5034  val 1.4328  ent 1.201  131s
+[update   80] train 1.4658  val 1.4106  ent 1.127  149s
+[update   90] train 1.4576  val 1.4078  ent 1.137  168s
+[update  100] train 1.5036  val 1.4006  ent 1.022  187s
+[update  110] train 1.4183  val 1.401  ent 1.147  206s
+[update  120] train 1.4437  val 1.3993  ent 1.128  224s
+[update  130] train 1.4183  val 1.3912  ent 1.214  243s
+[update  140] train 1.4097  val 1.3944  ent 1.016  260s
+[update  150] train 1.4255  val 1.3937  ent 1.015  279s
+[update  160] train 1.3568  val 1.3837  ent 0.963  297s
+[update  170] train 1.3841  val 1.3795  ent 0.908  314s
+[update  180] train 1.4039  val 1.3867  ent 0.942  332s
+[update  190] train 1.4312  val 1.3959  ent 1.017  351s
+[update  200] train 1.4007  val 1.4001  ent 1.004  368s
+[update  210] train 1.4032  val 1.3934  ent 0.914  387s
+[update  220] train 1.4455  val 1.3866  ent 0.908  404s
+[update  230] train 1.3738  val 1.3743  ent 0.968  422s
+[update  240] train 1.4336  val 1.3691  ent 1.085  440s
+[update  250] train 1.3759  val 1.3584  ent 0.959  458s
+[update  260] train 1.4115  val 1.3665  ent 0.966  476s
+[update  270] train 1.4241  val 1.3891  ent 1.100  494s
+[update  280] train 1.4176  val 1.3786  ent 0.963  513s
+[update  290] train 1.4274  val 1.3789  ent 0.918  532s
+[update  300] train 1.3734  val 1.3593  ent 0.907  551s
+[update  310] train 1.3053  val 1.3673  ent 0.774  569s
+[update  320] train 1.3736  val 1.369  ent 0.871  588s
+[update  330] train 1.3842  val 1.3615  ent 0.899  605s
+[update  340] train 1.3653  val 1.3732  ent 0.850  623s
+[update  350] train 1.3899  val 1.3643  ent 0.979  642s
+[update  360] train 1.4164  val 1.361  ent 0.862  660s
+[update  370] train 1.3949  val 1.3513  ent 0.903  680s
+[update  380] train 1.3802  val 1.3631  ent 0.902  698s
+[update  390] train 1.2997  val 1.3596  ent 0.833  715s
+[update  400] train 1.3643  val 1.3613  ent 0.818  733s
+done. best validation makespan/L0 = 1.3513  -> runs\ppo_gnn_no_machine_edges\seed1/best.pt
+Solving 300 instances with CP-SAT (5s each)...
+14916 (state, expert action) pairs
+[epoch   1] CE 1.5281  val 1.4384
+[epoch   2] CE 1.1178  val 1.4013
+[epoch   3] CE 1.0400  val 1.3863
+[epoch   4] CE 1.0170  val 1.3747
+[epoch   5] CE 0.9932  val 1.4184
+[epoch   6] CE 0.9693  val 1.3781
+[epoch   7] CE 0.9558  val 1.3628
+[epoch   8] CE 0.9570  val 1.3725
+[epoch   9] CE 0.9302  val 1.3709
+[epoch  10] CE 0.9150  val 1.3790
+[epoch  11] CE 0.9127  val 1.3751
+[epoch  12] CE 0.9030  val 1.3655
+[epoch  13] CE 0.8882  val 1.3658
+[epoch  14] CE 0.8710  val 1.3857
+[epoch  15] CE 0.8726  val 1.3440
+[epoch  16] CE 0.8733  val 1.3764
+[epoch  17] CE 0.8629  val 1.3705
+[epoch  18] CE 0.8709  val 1.3595
+[epoch  19] CE 0.8511  val 1.3901
+[epoch  20] CE 0.8467  val 1.3626
+[epoch  21] CE 0.8400  val 1.3556
+[epoch  22] CE 0.8311  val 1.3774
+[epoch  23] CE 0.8265  val 1.3799
+[epoch  24] CE 0.8261  val 1.3701
+[epoch  25] CE 0.8259  val 1.3750
+[epoch  26] CE 0.8142  val 1.3448
+[epoch  27] CE 0.8096  val 1.3890
+[epoch  28] CE 0.8128  val 1.3678
+[epoch  29] CE 0.8024  val 1.3498
+[epoch  30] CE 0.8052  val 1.3523
+done. best validation makespan/L0 = 1.3440
+[update    1] train 2.2213  val   ent 1.876  2s
+[update   10] train 1.7812  val 1.5016  ent 1.874  25s
+[update   20] train 1.5737  val 1.4382  ent 1.600  46s
+[update   30] train 1.4530  val 1.405  ent 1.323  68s
+[update   40] train 1.4953  val 1.4138  ent 1.376  91s
+[update   50] train 1.5051  val 1.4012  ent 1.210  113s
+[update   60] train 1.3901  val 1.398  ent 1.155  136s
+[update   70] train 1.4590  val 1.3979  ent 1.224  159s
+[update   80] train 1.4262  val 1.3965  ent 1.156  182s
+[update   90] train 1.4316  val 1.388  ent 1.036  204s
+[update  100] train 1.4381  val 1.3766  ent 1.147  227s
+[update  110] train 1.3963  val 1.3901  ent 1.192  250s
+[update  120] train 1.3883  val 1.3846  ent 1.200  273s
+[update  130] train 1.4246  val 1.3781  ent 1.032  297s
+[update  140] train 1.4250  val 1.3815  ent 1.014  320s
+[update  150] train 1.3511  val 1.3656  ent 1.000  343s
+[update  160] train 1.4559  val 1.3689  ent 0.827  365s
+[update  170] train 1.4241  val 1.3599  ent 0.912  390s
+[update  180] train 1.3876  val 1.3771  ent 0.907  414s
+[update  190] train 1.4804  val 1.379  ent 0.932  437s
+[update  200] train 1.3972  val 1.3905  ent 0.932  461s
+[update  210] train 1.4724  val 1.3923  ent 0.959  485s
+[update  220] train 1.3712  val 1.4038  ent 0.991  508s
+[update  230] train 1.3649  val 1.3974  ent 1.025  532s
+[update  240] train 1.4821  val 1.4139  ent 1.066  555s
+[update  250] train 1.4007  val 1.403  ent 0.969  579s
+[update  260] train 1.3757  val 1.3997  ent 0.978  603s
+[update  270] train 1.3766  val 1.3702  ent 0.929  628s
+[update  280] train 1.3353  val 1.3719  ent 0.640  653s
+[update  290] train 1.3871  val 1.3948  ent 0.947  679s
+[update  300] train 1.4089  val 1.3941  ent 0.778  702s
+[update  310] train 1.3723  val 1.3995  ent 0.746  728s
+[update  320] train 1.3997  val 1.3832  ent 0.752  750s
+[update  330] train 1.4329  val 1.3697  ent 0.877  775s
+[update  340] train 1.3609  val 1.3777  ent 0.870  799s
+[update  350] train 1.4339  val 1.3783  ent 0.859  823s
+[update  360] train 1.3420  val 1.3634  ent 0.718  847s
+[update  370] train 1.3928  val 1.3675  ent 0.833  870s
+[update  380] train 1.4121  val 1.3762  ent 0.879  891s
+[update  390] train 1.4013  val 1.3691  ent 0.954  914s
+[update  400] train 1.3911  val 1.3752  ent 0.925  935s
+done. best validation makespan/L0 = 1.3599  -> runs\ppo_gnn\seed2/best.pt
+[update    1] train 2.2142  val   ent 1.859  1s
+[update   10] train 1.7397  val 1.4047  ent 1.826  12s
+[update   20] train 1.5017  val 1.3934  ent 1.672  23s
+[update   30] train 1.4687  val 1.3948  ent 1.483  35s
+[update   40] train 1.4893  val 1.4085  ent 1.489  48s
+[update   50] train 1.4829  val 1.4087  ent 1.339  61s
+[update   60] train 1.4365  val 1.3942  ent 1.174  74s
+[update   70] train 1.4581  val 1.391  ent 1.163  85s
+[update   80] train 1.3882  val 1.3819  ent 1.072  99s
+[update   90] train 1.4151  val 1.3899  ent 0.933  112s
+[update  100] train 1.4688  val 1.4002  ent 0.955  127s
+[update  110] train 1.3621  val 1.3902  ent 1.017  140s
+[update  120] train 1.3869  val 1.4007  ent 1.085  152s
+[update  130] train 1.3945  val 1.3961  ent 0.975  163s
+[update  140] train 1.4357  val 1.3947  ent 0.990  174s
+[update  150] train 1.4029  val 1.4005  ent 0.877  185s
+[update  160] train 1.4740  val 1.3815  ent 0.782  195s
+[update  170] train 1.4459  val 1.3709  ent 0.876  206s
+[update  180] train 1.3883  val 1.3788  ent 0.913  218s
+[update  190] train 1.4253  val 1.3761  ent 0.898  229s
+[update  200] train 1.4401  val 1.3833  ent 0.766  241s
+[update  210] train 1.4491  val 1.3797  ent 0.834  253s
+[update  220] train 1.3574  val 1.3884  ent 0.755  264s
+[update  230] train 1.3654  val 1.3863  ent 0.821  275s
+[update  240] train 1.4200  val 1.3691  ent 0.830  285s
+[update  250] train 1.4162  val 1.3839  ent 0.737  296s
+[update  260] train 1.3480  val 1.3839  ent 0.785  307s
+[update  270] train 1.3417  val 1.3894  ent 0.864  318s
+[update  280] train 1.2890  val 1.3798  ent 0.647  329s
+[update  290] train 1.3613  val 1.3913  ent 0.900  339s
+[update  300] train 1.4490  val 1.3824  ent 0.799  350s
+[update  310] train 1.3984  val 1.3823  ent 0.749  360s
+[update  320] train 1.4280  val 1.3837  ent 0.703  371s
+[update  330] train 1.4170  val 1.3891  ent 0.781  382s
+[update  340] train 1.3312  val 1.3789  ent 0.742  393s
+[update  350] train 1.3989  val 1.3818  ent 0.783  404s
+[update  360] train 1.3423  val 1.3867  ent 0.654  415s
+[update  370] train 1.4108  val 1.3873  ent 0.681  425s
+[update  380] train 1.4006  val 1.3932  ent 0.732  435s
+[update  390] train 1.4137  val 1.3791  ent 0.731  446s
+[update  400] train 1.3775  val 1.376  ent 0.682  456s
+done. best validation makespan/L0 = 1.3691  -> runs\ppo_mlp\seed2/best.pt
+[update    1] train 2.1979  val   ent 1.882  2s
+[update   10] train 1.7957  val 1.5138  ent 1.891  19s
+[update   20] train 1.5805  val 1.4574  ent 1.700  37s
+[update   30] train 1.5567  val 1.4546  ent 1.513  54s
+[update   40] train 1.5014  val 1.4108  ent 1.507  72s
+[update   50] train 1.4982  val 1.3987  ent 1.417  90s
+[update   60] train 1.4849  val 1.3985  ent 1.291  109s
+[update   70] train 1.4678  val 1.388  ent 1.292  127s
+[update   80] train 1.4271  val 1.3936  ent 1.216  145s
+[update   90] train 1.4440  val 1.3854  ent 1.142  162s
+[update  100] train 1.4038  val 1.3871  ent 1.177  180s
+[update  110] train 1.3917  val 1.4008  ent 1.210  198s
+[update  120] train 1.4595  val 1.3911  ent 1.244  216s
+[update  130] train 1.4210  val 1.3879  ent 1.113  233s
+[update  140] train 1.4388  val 1.3923  ent 1.170  251s
+[update  150] train 1.3726  val 1.3793  ent 1.043  268s
+[update  160] train 1.4441  val 1.3802  ent 0.915  285s
+[update  170] train 1.4493  val 1.3714  ent 1.018  304s
+[update  180] train 1.3900  val 1.3796  ent 1.044  322s
+[update  190] train 1.4308  val 1.3827  ent 1.040  340s
+[update  200] train 1.4080  val 1.384  ent 0.972  358s
+[update  210] train 1.4780  val 1.3788  ent 1.039  376s
+[update  220] train 1.3592  val 1.3733  ent 0.945  393s
+[update  230] train 1.3681  val 1.3694  ent 0.967  412s
+[update  240] train 1.4435  val 1.3654  ent 1.088  430s
+[update  250] train 1.3917  val 1.3588  ent 1.021  448s
+[update  260] train 1.3550  val 1.3516  ent 1.022  466s
+[update  270] train 1.3173  val 1.3534  ent 1.076  483s
+[update  280] train 1.2980  val 1.3532  ent 0.791  502s
+[update  290] train 1.3762  val 1.3588  ent 1.027  520s
+[update  300] train 1.4322  val 1.3553  ent 0.995  537s
+[update  310] train 1.3945  val 1.3755  ent 0.902  555s
+[update  320] train 1.3984  val 1.3657  ent 0.937  572s
+[update  330] train 1.4293  val 1.3707  ent 1.020  591s
+[update  340] train 1.3343  val 1.3632  ent 0.957  609s
+[update  350] train 1.4482  val 1.3664  ent 0.943  628s
+[update  360] train 1.3384  val 1.3603  ent 0.770  646s
+[update  370] train 1.3855  val 1.3647  ent 0.814  664s
+[update  380] train 1.3935  val 1.3603  ent 0.829  681s
+[update  390] train 1.4358  val 1.3738  ent 0.802  699s
+[update  400] train 1.3821  val 1.3742  ent 0.804  716s
+done. best validation makespan/L0 = 1.3516  -> runs\ppo_gnn_no_machine_edges\seed2/best.pt
+Solving 300 instances with CP-SAT (5s each)...
+15308 (state, expert action) pairs
+[epoch   1] CE 1.5227  val 1.4342
+[epoch   2] CE 1.0932  val 1.3882
+[epoch   3] CE 1.0146  val 1.4012
+[epoch   4] CE 0.9871  val 1.3676
+[epoch   5] CE 0.9601  val 1.3608
+[epoch   6] CE 0.9445  val 1.3609
+[epoch   7] CE 0.9243  val 1.3600
+[epoch   8] CE 0.9155  val 1.3641
+[epoch   9] CE 0.9029  val 1.3725
+[epoch  10] CE 0.8959  val 1.3873
+[epoch  11] CE 0.8900  val 1.3772
+[epoch  12] CE 0.8819  val 1.3681
+[epoch  13] CE 0.8794  val 1.3662
+[epoch  14] CE 0.8565  val 1.3797
+[epoch  15] CE 0.8586  val 1.3552
+[epoch  16] CE 0.8490  val 1.3596
+[epoch  17] CE 0.8400  val 1.3736
+[epoch  18] CE 0.8267  val 1.3683
+[epoch  19] CE 0.8223  val 1.3702
+[epoch  20] CE 0.8164  val 1.3540
+[epoch  21] CE 0.8097  val 1.3555
+[epoch  22] CE 0.8069  val 1.3662
+[epoch  23] CE 0.7965  val 1.3440
+[epoch  24] CE 0.7919  val 1.3487
+[epoch  25] CE 0.7887  val 1.3521
+[epoch  26] CE 0.7873  val 1.3573
+[epoch  27] CE 0.7722  val 1.3523
+[epoch  28] CE 0.7645  val 1.3547
+[epoch  29] CE 0.7726  val 1.3583
+[epoch  30] CE 0.7603  val 1.3467
+done. best validation makespan/L0 = 1.3440
+[update    1] train 2.2807  val   ent 1.931  3s
+[update   10] train 1.7514  val 1.4426  ent 1.853  24s
+[update   20] train 1.4876  val 1.3973  ent 1.499  46s
+[update   30] train 1.4736  val 1.3944  ent 1.300  67s
+[update   40] train 1.4518  val 1.3818  ent 1.210  89s
+[update   50] train 1.3985  val 1.3764  ent 1.142  110s
+[update   60] train 1.5107  val 1.3846  ent 1.157  133s
+[update   70] train 1.4137  val 1.3614  ent 1.172  156s
+[update   80] train 1.4476  val 1.3792  ent 1.020  177s
+[update   90] train 1.3615  val 1.3779  ent 1.093  199s
+[update  100] train 1.3646  val 1.3637  ent 0.960  221s
+[update  110] train 1.3970  val 1.3835  ent 1.036  243s
+[update  120] train 1.3741  val 1.387  ent 0.932  265s
+[update  130] train 1.4008  val 1.387  ent 1.023  287s
+[update  140] train 1.4156  val 1.3932  ent 1.048  310s
+[update  150] train 1.4152  val 1.3914  ent 0.919  330s
+[update  160] train 1.3945  val 1.4024  ent 0.860  352s
+[update  170] train 1.3638  val 1.4019  ent 0.902  375s
+[update  180] train 1.4226  val 1.4122  ent 0.826  398s
+[update  190] train 1.4533  val 1.3844  ent 0.867  419s
+[update  200] train 1.3910  val 1.395  ent 0.841  441s
+[update  210] train 1.3955  val 1.3902  ent 0.879  463s
+[update  220] train 1.3653  val 1.3889  ent 1.102  485s
+[update  230] train 1.4725  val 1.3804  ent 1.056  508s
+[update  240] train 1.3793  val 1.3676  ent 1.089  530s
+[update  250] train 1.3927  val 1.3784  ent 1.007  552s
+[update  260] train 1.3924  val 1.3904  ent 0.848  574s
+[update  270] train 1.4126  val 1.3767  ent 0.809  596s
+[update  280] train 1.3777  val 1.3604  ent 1.038  618s
+[update  290] train 1.3620  val 1.3721  ent 0.744  640s
+[update  300] train 1.3071  val 1.3811  ent 0.834  661s
+[update  310] train 1.3886  val 1.3852  ent 0.946  685s
+[update  320] train 1.3966  val 1.3802  ent 0.903  708s
+[update  330] train 1.3737  val 1.3822  ent 1.017  730s
+[update  340] train 1.3663  val 1.3702  ent 0.903  751s
+[update  350] train 1.3970  val 1.3673  ent 0.968  774s
+[update  360] train 1.4222  val 1.372  ent 1.053  797s
+[update  370] train 1.3510  val 1.3686  ent 0.795  818s
+[update  380] train 1.3757  val 1.3673  ent 0.947  840s
+[update  390] train 1.3629  val 1.3589  ent 0.818  862s
+[update  400] train 1.3995  val 1.3603  ent 0.957  883s
+done. best validation makespan/L0 = 1.3589  -> runs\ppo_gnn\seed3/best.pt
+[update    1] train 2.3215  val   ent 1.910  1s
+[update   10] train 1.6926  val 1.4054  ent 1.845  11s
+[update   20] train 1.5178  val 1.4161  ent 1.621  22s
+[update   30] train 1.4885  val 1.3817  ent 1.424  32s
+[update   40] train 1.4871  val 1.3844  ent 1.363  43s
+[update   50] train 1.4376  val 1.3793  ent 1.302  53s
+[update   60] train 1.4975  val 1.3688  ent 1.301  64s
+[update   70] train 1.4354  val 1.3877  ent 1.332  75s
+[update   80] train 1.5091  val 1.3903  ent 1.151  85s
+[update   90] train 1.3992  val 1.3821  ent 1.208  96s
+[update  100] train 1.3832  val 1.3726  ent 1.112  107s
+[update  110] train 1.3565  val 1.359  ent 1.168  117s
+[update  120] train 1.4053  val 1.3697  ent 1.056  128s
+[update  130] train 1.3733  val 1.363  ent 1.057  138s
+[update  140] train 1.3608  val 1.3694  ent 1.078  149s
+[update  150] train 1.4113  val 1.3793  ent 0.905  159s
+[update  160] train 1.3873  val 1.3702  ent 0.912  170s
+[update  170] train 1.3473  val 1.381  ent 0.922  180s
+[update  180] train 1.4000  val 1.3803  ent 0.955  191s
+[update  190] train 1.4296  val 1.3857  ent 0.959  202s
+[update  200] train 1.3541  val 1.3871  ent 0.861  212s
+[update  210] train 1.3854  val 1.3938  ent 0.860  222s
+[update  220] train 1.3536  val 1.3765  ent 0.884  233s
+[update  230] train 1.4629  val 1.3845  ent 0.926  243s
+[update  240] train 1.3844  val 1.3865  ent 0.826  254s
+[update  250] train 1.3755  val 1.3865  ent 0.745  264s
+[update  260] train 1.3656  val 1.3721  ent 0.693  275s
+[update  270] train 1.3663  val 1.3807  ent 0.730  286s
+[update  280] train 1.3847  val 1.3734  ent 0.846  296s
+[update  290] train 1.3596  val 1.375  ent 0.679  307s
+[update  300] train 1.3259  val 1.3649  ent 0.677  318s
+[update  310] train 1.3810  val 1.3762  ent 0.792  329s
+[update  320] train 1.3937  val 1.3734  ent 0.742  340s
+[update  330] train 1.3352  val 1.3702  ent 0.793  350s
+[update  340] train 1.3682  val 1.3718  ent 0.708  361s
+[update  350] train 1.3811  val 1.3626  ent 0.710  371s
+[update  360] train 1.3826  val 1.3703  ent 0.881  382s
+[update  370] train 1.2964  val 1.3635  ent 0.636  393s
+[update  380] train 1.3735  val 1.3646  ent 0.737  403s
+[update  390] train 1.3660  val 1.3667  ent 0.678  414s
+[update  400] train 1.3850  val 1.3686  ent 0.633  424s
+done. best validation makespan/L0 = 1.3590  -> runs\ppo_mlp\seed3/best.pt
+[update    1] train 2.2384  val   ent 1.934  2s
+[update   10] train 1.7635  val 1.4637  ent 1.843  19s
+[update   20] train 1.5069  val 1.4275  ent 1.527  37s
+[update   30] train 1.5207  val 1.4205  ent 1.307  54s
+[update   40] train 1.5122  val 1.4103  ent 1.303  71s
+[update   50] train 1.4589  val 1.4089  ent 1.235  88s
+[update   60] train 1.5080  val 1.42  ent 1.264  106s
+[update   70] train 1.4389  val 1.4004  ent 1.291  125s
+[update   80] train 1.5187  val 1.3984  ent 1.213  142s
+[update   90] train 1.3853  val 1.3962  ent 1.246  159s
+[update  100] train 1.4479  val 1.3895  ent 1.139  177s
+[update  110] train 1.3992  val 1.3868  ent 1.286  195s
+[update  120] train 1.4699  val 1.3899  ent 1.222  212s
+[update  130] train 1.4369  val 1.3894  ent 1.175  230s
+[update  140] train 1.4092  val 1.4018  ent 1.246  248s
+[update  150] train 1.4357  val 1.4025  ent 1.042  265s
+[update  160] train 1.4225  val 1.4082  ent 1.032  283s
+[update  170] train 1.3793  val 1.4072  ent 1.065  302s
+[update  180] train 1.3951  val 1.3957  ent 1.065  321s
+[update  190] train 1.4392  val 1.4079  ent 1.080  338s
+[update  200] train 1.3745  val 1.4152  ent 0.998  355s
+[update  210] train 1.4631  val 1.4032  ent 1.001  373s
+[update  220] train 1.4002  val 1.4045  ent 0.976  391s
+[update  230] train 1.5146  val 1.3923  ent 1.001  409s
+[update  240] train 1.3889  val 1.4034  ent 0.871  427s
+[update  250] train 1.4153  val 1.4001  ent 0.863  444s
+[update  260] train 1.4066  val 1.4102  ent 0.743  462s
+[update  270] train 1.4088  val 1.4211  ent 0.751  480s
+[update  280] train 1.4094  val 1.4109  ent 0.962  497s
+[update  290] train 1.3841  val 1.4029  ent 0.757  515s
+[update  300] train 1.3401  val 1.4069  ent 0.800  532s
+[update  310] train 1.4091  val 1.3905  ent 0.910  551s
+[update  320] train 1.3925  val 1.395  ent 0.758  570s
+[update  330] train 1.3844  val 1.3881  ent 0.896  588s
+[update  340] train 1.4099  val 1.391  ent 0.718  605s
+[update  350] train 1.3922  val 1.3992  ent 0.738  623s
+[update  360] train 1.4275  val 1.3825  ent 0.848  642s
+[update  370] train 1.3558  val 1.3841  ent 0.696  659s
+[update  380] train 1.4066  val 1.3749  ent 0.778  677s
+[update  390] train 1.3767  val 1.3888  ent 0.704  695s
+[update  400] train 1.3989  val 1.3682  ent 0.761  713s
+done. best validation makespan/L0 = 1.3682  -> runs\ppo_gnn_no_machine_edges\seed3/best.pt
+Solving 300 instances with CP-SAT (5s each)...
+15224 (state, expert action) pairs
+[epoch   1] CE 1.5127  val 1.4185
+[epoch   2] CE 1.1242  val 1.4236
+[epoch   3] CE 1.0414  val 1.4081
+[epoch   4] CE 1.0075  val 1.3851
+[epoch   5] CE 0.9899  val 1.3465
+[epoch   6] CE 0.9695  val 1.4044
+[epoch   7] CE 0.9515  val 1.3754
+[epoch   8] CE 0.9396  val 1.3800
+[epoch   9] CE 0.9305  val 1.3749
+[epoch  10] CE 0.9204  val 1.3692
+[epoch  11] CE 0.9133  val 1.3556
+[epoch  12] CE 0.9020  val 1.3575
+[epoch  13] CE 0.8951  val 1.3666
+[epoch  14] CE 0.8846  val 1.3742
+[epoch  15] CE 0.8835  val 1.3742
+[epoch  16] CE 0.8720  val 1.3665
+[epoch  17] CE 0.8762  val 1.3654
+[epoch  18] CE 0.8651  val 1.3731
+[epoch  19] CE 0.8570  val 1.3513
+[epoch  20] CE 0.8516  val 1.3619
+[epoch  21] CE 0.8410  val 1.3592
+[epoch  22] CE 0.8505  val 1.3604
+[epoch  23] CE 0.8343  val 1.3605
+[epoch  24] CE 0.8318  val 1.3597
+[epoch  25] CE 0.8310  val 1.3426
+[epoch  26] CE 0.8214  val 1.3561
+[epoch  27] CE 0.8175  val 1.3754
+[epoch  28] CE 0.8159  val 1.3684
+[epoch  29] CE 0.8089  val 1.3702
+[epoch  30] CE 0.8015  val 1.3525
+done. best validation makespan/L0 = 1.3426
+usage: train.py [-h] --config CONFIG [--seed SEED] [--out OUT]
+                [--set [SET ...]]
+train.py: error: argument --seed: invalid int value: '4bash'
+== 1. training (identical budget for every learned method) ==
+[update    1] train 2.4406  val   ent 1.917  4s
+[update   10] train 1.8064  val 1.5301  ent 1.818  32s
+[update   20] train 1.6580  val 1.3998  ent 1.683  65s
+[update   30] train 1.4728  val 1.4163  ent 1.431  98s
+[update   40] train 1.4443  val 1.4014  ent 1.164  124s
+[update   50] train 1.4793  val 1.409  ent 1.338  147s
+[update   60] train 1.4503  val 1.4022  ent 1.309  169s
+[update   70] train 1.4364  val 1.3963  ent 1.237  192s
+[update   80] train 1.4457  val 1.395  ent 1.183  214s
+[update   90] train 1.3944  val 1.371  ent 1.224  238s
+[update  100] train 1.4601  val 1.3739  ent 1.151  260s
+[update  110] train 1.4322  val 1.386  ent 1.084  283s
+[update  120] train 1.4412  val 1.3909  ent 1.031  305s
+[update  130] train 1.4621  val 1.4  ent 0.913  326s
+[update  140] train 1.4659  val 1.3772  ent 1.038  349s
+[update  150] train 1.3738  val 1.3695  ent 0.869  372s
+[update  160] train 1.4910  val 1.3764  ent 1.047  396s
+[update  170] train 1.3998  val 1.3875  ent 0.848  418s
+[update  180] train 1.4026  val 1.3779  ent 0.894  440s
+[update  190] train 1.3634  val 1.3788  ent 1.064  463s
+[update  200] train 1.4177  val 1.3826  ent 0.941  485s
+[update  210] train 1.3829  val 1.3914  ent 0.986  506s
+[update  220] train 1.4006  val 1.3944  ent 1.169  527s
+[update  230] train 1.3550  val 1.3816  ent 1.093  549s
+[update  240] train 1.3983  val 1.3845  ent 0.946  572s
+[update  250] train 1.4250  val 1.4054  ent 1.007  595s
+[update  260] train 1.4182  val 1.389  ent 1.008  618s
+[update  270] train 1.3850  val 1.4015  ent 1.086  639s
+[update  280] train 1.3962  val 1.4087  ent 1.065  660s
+[update  290] train 1.4547  val 1.402  ent 1.121  682s
+[update  300] train 1.3611  val 1.3898  ent 0.970  705s
+[update  310] train 1.3861  val 1.4  ent 0.991  727s
+[update  320] train 1.3799  val 1.3897  ent 0.862  748s
+[update  330] train 1.3983  val 1.3959  ent 1.092  772s
+[update  340] train 1.3890  val 1.3615  ent 1.134  794s
+[update  350] train 1.3875  val 1.378  ent 0.957  817s
+[update  360] train 1.4070  val 1.3887  ent 1.017  839s
+[update  370] train 1.4337  val 1.3855  ent 0.969  861s
+[update  380] train 1.3982  val 1.4057  ent 0.854  883s
+[update  390] train 1.4095  val 1.4024  ent 0.835  904s
+[update  400] train 1.4361  val 1.4036  ent 1.060  927s
+done. best validation makespan/L0 = 1.3615  -> runs\ppo_gnn\seed0/best.pt
+[update    1] train 2.3462  val   ent 1.815  2s
+[update   10] train 1.6788  val 1.4599  ent 1.764  24s
+[update   20] train 1.5593  val 1.4677  ent 1.547  47s
+[update   30] train 1.4731  val 1.4172  ent 1.431  68s
+[update   40] train 1.4516  val 1.3912  ent 1.362  90s
+[update   50] train 1.4056  val 1.4015  ent 1.282  112s
+[update   60] train 1.4522  val 1.3947  ent 1.289  135s
+[update   70] train 1.4149  val 1.4053  ent 1.195  158s
+[update   80] train 1.4532  val 1.3785  ent 1.197  179s
+[update   90] train 1.4355  val 1.3927  ent 1.060  202s
+[update  100] train 1.4373  val 1.3982  ent 1.306  226s
+[update  110] train 1.5376  val 1.3827  ent 1.316  254s
+[update  120] train 1.4437  val 1.407  ent 1.216  277s
+[update  130] train 1.4457  val 1.4035  ent 1.168  302s
+[update  140] train 1.4598  val 1.4051  ent 1.160  325s
+[update  150] train 1.4245  val 1.4009  ent 1.201  350s
+[update  160] train 1.3685  val 1.4011  ent 1.100  374s
+[update  170] train 1.3624  val 1.3827  ent 1.079  398s
+[update  180] train 1.4094  val 1.3781  ent 1.090  421s
+[update  190] train 1.3693  val 1.3972  ent 1.104  445s
+[update  200] train 1.4011  val 1.3977  ent 1.072  469s
+[update  210] train 1.3544  val 1.3844  ent 1.139  493s
+[update  220] train 1.4286  val 1.3902  ent 1.056  518s
+[update  230] train 1.4445  val 1.3686  ent 1.198  543s
+[update  240] train 1.3983  val 1.3929  ent 1.138  568s
+[update  250] train 1.4710  val 1.4121  ent 1.213  593s
+[update  260] train 1.3946  val 1.4234  ent 1.055  617s
+[update  270] train 1.4982  val 1.41  ent 1.156  643s
+[update  280] train 1.4650  val 1.404  ent 1.146  669s
+[update  290] train 1.3544  val 1.3964  ent 0.892  693s
+[update  300] train 1.3643  val 1.3788  ent 1.124  718s
+[update  310] train 1.3620  val 1.3683  ent 1.135  743s
+[update  320] train 1.3967  val 1.3661  ent 1.178  772s
+[update  330] train 1.3888  val 1.38  ent 1.077  797s
+[update  340] train 1.3209  val 1.3819  ent 1.009  822s
+[update  350] train 1.3831  val 1.3697  ent 0.860  847s
+[update  360] train 1.3412  val 1.3777  ent 0.655  872s
+[update  370] train 1.3730  val 1.3707  ent 0.946  898s
+[update  380] train 1.4314  val 1.3738  ent 1.045  924s
+[update  390] train 1.3665  val 1.3882  ent 1.032  950s
+[update  400] train 1.3807  val 1.3823  ent 1.147  977s
+done. best validation makespan/L0 = 1.3661  -> runs\ppo_gnn\seed4/best.pt
+[update    1] train 2.3900  val   ent 1.824  1s
+[update   10] train 1.7549  val 1.483  ent 1.787  13s
+[update   20] train 1.6803  val 1.4088  ent 1.705  24s
+[update   30] train 1.4807  val 1.3854  ent 1.571  35s
+[update   40] train 1.4547  val 1.3777  ent 1.464  47s
+[update   50] train 1.3914  val 1.3752  ent 1.292  59s
+[update   60] train 1.4729  val 1.3592  ent 1.294  71s
+[update   70] train 1.4148  val 1.3644  ent 1.250  83s
+[update   80] train 1.4882  val 1.3679  ent 1.222  94s
+[update   90] train 1.4146  val 1.3836  ent 1.001  106s
+[update  100] train 1.4197  val 1.3741  ent 1.142  118s
+[update  110] train 1.4643  val 1.3665  ent 1.126  130s
+[update  120] train 1.4042  val 1.3686  ent 1.030  141s
+[update  130] train 1.3974  val 1.3686  ent 1.036  153s
+[update  140] train 1.3778  val 1.365  ent 1.101  164s
+[update  150] train 1.3986  val 1.3766  ent 1.101  176s
+[update  160] train 1.3167  val 1.3625  ent 0.907  187s
+[update  170] train 1.3618  val 1.359  ent 0.929  199s
+[update  180] train 1.3662  val 1.3583  ent 0.883  210s
+[update  190] train 1.3269  val 1.3681  ent 0.799  221s
+[update  200] train 1.3819  val 1.3635  ent 0.881  233s
+[update  210] train 1.3472  val 1.3567  ent 0.970  245s
+[update  220] train 1.3981  val 1.3713  ent 0.895  256s
+[update  230] train 1.3996  val 1.3783  ent 0.968  269s
+[update  240] train 1.3844  val 1.3718  ent 0.944  280s
+[update  250] train 1.4361  val 1.3725  ent 1.032  292s
+[update  260] train 1.3544  val 1.3644  ent 0.963  303s
+[update  270] train 1.4066  val 1.3603  ent 0.985  315s
+[update  280] train 1.4026  val 1.3687  ent 1.016  327s
+[update  290] train 1.3444  val 1.3701  ent 0.878  338s
+[update  300] train 1.3437  val 1.3782  ent 1.000  350s
+[update  310] train 1.3618  val 1.3652  ent 0.955  361s
+[update  320] train 1.3613  val 1.3559  ent 0.990  374s
+[update  330] train 1.3565  val 1.3656  ent 0.886  386s
+[update  340] train 1.2940  val 1.3617  ent 0.828  397s
+[update  350] train 1.3615  val 1.3555  ent 0.796  409s
+[update  360] train 1.3492  val 1.3472  ent 0.580  420s
+[update  370] train 1.3785  val 1.3611  ent 0.828  432s
+[update  380] train 1.3694  val 1.3591  ent 0.840  444s
+[update  390] train 1.3202  val 1.3527  ent 0.817  455s
+[update  400] train 1.3431  val 1.3446  ent 0.821  468s
+done. best validation makespan/L0 = 1.3446  -> runs\ppo_mlp\seed4/best.pt
+[update    1] train 2.3914  val   ent 1.817  2s
+[update   10] train 1.8164  val 1.4799  ent 1.837  22s
+[update   20] train 1.7384  val 1.4505  ent 1.729  43s
+[update   30] train 1.5649  val 1.4551  ent 1.596  62s
+[update   40] train 1.4663  val 1.4303  ent 1.485  84s
+[update   50] train 1.4306  val 1.4318  ent 1.311  104s
+[update   60] train 1.4740  val 1.429  ent 1.278  126s
+[update   70] train 1.4490  val 1.4115  ent 1.175  148s
+[update   80] train 1.4848  val 1.4112  ent 1.177  168s
+[update   90] train 1.4667  val 1.4083  ent 1.018  190s
+[update  100] train 1.3979  val 1.3993  ent 1.147  212s
+[update  110] train 1.5063  val 1.4001  ent 1.105  234s
+[update  120] train 1.4237  val 1.3973  ent 1.087  253s
+[update  130] train 1.4488  val 1.379  ent 1.215  274s
+[update  140] train 1.4238  val 1.3797  ent 1.116  295s
+[update  150] train 1.4167  val 1.3672  ent 1.145  316s
+[update  160] train 1.3533  val 1.3754  ent 1.030  336s
+[update  170] train 1.3706  val 1.376  ent 1.038  357s
+[update  180] train 1.3987  val 1.3823  ent 1.018  377s
+[update  190] train 1.3758  val 1.3939  ent 0.917  398s
+[update  200] train 1.4016  val 1.3874  ent 0.949  419s
+[update  210] train 1.3485  val 1.3957  ent 1.020  441s
+[update  220] train 1.3939  val 1.3979  ent 0.958  462s
+[update  230] train 1.4230  val 1.3877  ent 1.010  483s
+[update  240] train 1.3860  val 1.3869  ent 0.975  504s
+[update  250] train 1.4580  val 1.373  ent 1.151  526s
+[update  260] train 1.3892  val 1.3784  ent 1.060  546s
+[update  270] train 1.4393  val 1.3587  ent 1.093  568s
+[update  280] train 1.3965  val 1.3519  ent 1.104  591s
+[update  290] train 1.3389  val 1.3577  ent 0.908  611s
+[update  300] train 1.3767  val 1.3696  ent 0.998  632s
+[update  310] train 1.3998  val 1.3882  ent 0.885  655s
+[update  320] train 1.3872  val 1.3741  ent 1.025  677s
+[update  330] train 1.3871  val 1.3739  ent 0.892  698s
+[update  340] train 1.3342  val 1.3812  ent 0.996  719s
+[update  350] train 1.3397  val 1.3581  ent 0.924  741s
+[update  360] train 1.3636  val 1.3626  ent 0.673  762s
+[update  370] train 1.3840  val 1.3716  ent 0.862  784s
+[update  380] train 1.3802  val 1.3575  ent 0.959  806s
+[update  390] train 1.3928  val 1.3471  ent 0.909  827s
+[update  400] train 1.4036  val 1.3476  ent 0.892  849s
+done. best validation makespan/L0 = 1.3471  -> runs\ppo_gnn_no_machine_edges\seed4/best.pt
+Solving 300 instances with CP-SAT (5s each)...
+14972 (state, expert action) pairs
+[epoch   1] CE 1.5402  val 1.4366
+[epoch   2] CE 1.0912  val 1.4209
+[epoch   3] CE 1.0102  val 1.3906
+[epoch   4] CE 0.9758  val 1.3721
+[epoch   5] CE 0.9479  val 1.3744
+[epoch   6] CE 0.9472  val 1.3792
+[epoch   7] CE 0.9233  val 1.3660
+[epoch   8] CE 0.8998  val 1.3633
+[epoch   9] CE 0.8897  val 1.3764
+[epoch  10] CE 0.8785  val 1.3621
+[epoch  11] CE 0.8672  val 1.3582
+[epoch  12] CE 0.8700  val 1.3780
+[epoch  13] CE 0.8562  val 1.3611
+[epoch  14] CE 0.8546  val 1.3510
+[epoch  15] CE 0.8446  val 1.3697
+[epoch  16] CE 0.8392  val 1.3575
+[epoch  17] CE 0.8244  val 1.3560
+[epoch  18] CE 0.8248  val 1.3784
+[epoch  19] CE 0.8281  val 1.3791
+[epoch  20] CE 0.8139  val 1.3587
+[epoch  21] CE 0.8085  val 1.3656
+[epoch  22] CE 0.8082  val 1.3867
+[epoch  23] CE 0.8000  val 1.3615
+[epoch  24] CE 0.7950  val 1.3606
+[epoch  25] CE 0.7854  val 1.3852
+[epoch  26] CE 0.7860  val 1.3671
+[epoch  27] CE 0.7767  val 1.3638
+[epoch  28] CE 0.7802  val 1.3621
+[epoch  29] CE 0.7644  val 1.3701
+[epoch  30] CE 0.7608  val 1.3777
+done. best validation makespan/L0 = 1.3510
+== 2. benchmark data (optional, needs internet) ==
+ft10: saved, reference = 930
+la16: saved, reference = 945
+la21: saved, reference = 1046
+abz5: saved, reference = 1234
+ta01: saved, reference = 1231
+ta11: saved, reference = {'upper': 1361, 'lower': 1323}
+== 3. evaluation ==
+50 instances from 'random:10x10:50:20000', noise=0.0
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished cpsat
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 1300 rows -> results/in_dist_10x10.json
+30 instances from 'random:15x15:30:20001', noise=0.0
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished cpsat
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 780 rows -> results/gen_15x15.json
+20 instances from 'random:20x20:20:20002', noise=0.0
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished cpsat
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 520 rows -> results/gen_20x20.json
+30 instances from 'random:6x10:30:20003', noise=0.0
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished cpsat
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 780 rows -> results/gen_6x10.json
+50 instances from 'random:10x10:50:20000', noise=0.1
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 1250 rows -> results/noise_0.1.json
+50 instances from 'random:10x10:50:20000', noise=0.2
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 1250 rows -> results/noise_0.2.json
+50 instances from 'random:10x10:50:20000', noise=0.3
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 1250 rows -> results/noise_0.3.json
+6 instances from 'glob:data/benchmarks/*.txt', noise=0.0
+  finished fifo
+  finished spt
+  finished mwkr
+  finished cr
+  finished random
+  finished cpsat
+  finished ppo_gnn (seed 0)
+  finished ppo_mlp (seed 0)
+  finished ppo_gnn_no_machine_edges (seed 0)
+  finished imitation_gnn (seed 0)
+  finished ppo_gnn (seed 1)
+  finished ppo_mlp (seed 1)
+  finished ppo_gnn_no_machine_edges (seed 1)
+  finished imitation_gnn (seed 1)
+  finished ppo_gnn (seed 2)
+  finished ppo_mlp (seed 2)
+  finished ppo_gnn_no_machine_edges (seed 2)
+  finished imitation_gnn (seed 2)
+  finished ppo_gnn (seed 3)
+  finished ppo_mlp (seed 3)
+  finished ppo_gnn_no_machine_edges (seed 3)
+  finished imitation_gnn (seed 3)
+  finished ppo_gnn (seed 4)
+  finished ppo_mlp (seed 4)
+  finished ppo_gnn_no_machine_edges (seed 4)
+  finished imitation_gnn (seed 4)
+wrote 156 rows -> results/benchmarks.json
+== 4. tables + figures ==
+| set                        |   noise | method                   |   n_seeds |   makespan |   ratio_to_L0 |   ratio_std_seeds |   feasible_rate |   runtime_ms |   gap_% |   gap_std_seeds |
+|:---------------------------|--------:|:-------------------------|----------:|-----------:|--------------:|------------------:|----------------:|-------------:|--------:|----------------:|
+| glob:data/benchmarks/*.txt |     0   | cpsat                    |         1 |   1138.67  |         1.301 |           nan     |               1 |    29346.7   |   0     |         nan     |
+| glob:data/benchmarks/*.txt |     0   | cr                       |         1 |   1422.33  |         1.622 |           nan     |               1 |       28.496 |  24.955 |         nan     |
+| glob:data/benchmarks/*.txt |     0   | fifo                     |         1 |   1380.5   |         1.585 |           nan     |               1 |       26.943 |  21.725 |         nan     |
+| glob:data/benchmarks/*.txt |     0   | imitation_gnn            |         5 |   1339.1   |         1.522 |             0.018 |               1 |      516.252 |  17.238 |           1.118 |
+| glob:data/benchmarks/*.txt |     0   | mwkr                     |         1 |   1328.5   |         1.516 |           nan     |               1 |       27.211 |  16.684 |         nan     |
+| glob:data/benchmarks/*.txt |     0   | ppo_gnn                  |         5 |   1368.9   |         1.563 |             0.023 |               1 |      518.656 |  20.267 |           1.773 |
+| glob:data/benchmarks/*.txt |     0   | ppo_gnn_no_machine_edges |         5 |   1347.5   |         1.542 |             0.032 |               1 |      409.847 |  18.549 |           2.412 |
+| glob:data/benchmarks/*.txt |     0   | ppo_mlp                  |         5 |   1354.33  |         1.547 |             0.038 |               1 |      192.213 |  18.931 |           2.879 |
+| glob:data/benchmarks/*.txt |     0   | random                   |         1 |   2310     |         2.62  |           nan     |               1 |       25.736 | 101.498 |         nan     |
+| glob:data/benchmarks/*.txt |     0   | spt                      |         1 |   1372.17  |         1.56  |           nan     |               1 |       27.633 |  20.282 |         nan     |
+| random:10x10:50:20000      |     0   | cpsat                    |         1 |    812.84  |         1.225 |           nan     |               1 |      687.71  |   0     |         nan     |
+| random:10x10:50:20000      |     0   | cr                       |         1 |   1029.46  |         1.554 |           nan     |               1 |       16.877 |  26.728 |         nan     |
+| random:10x10:50:20000      |     0   | fifo                     |         1 |   1000.24  |         1.509 |           nan     |               1 |       16.238 |  23.123 |         nan     |
+| random:10x10:50:20000      |     0   | imitation_gnn            |         5 |    913.748 |         1.377 |             0.001 |               1 |      337.402 |  12.411 |           0.058 |
+| random:10x10:50:20000      |     0   | mwkr                     |         1 |    942.4   |         1.422 |           nan     |               1 |       15.825 |  16.027 |         nan     |
+| random:10x10:50:20000      |     0   | ppo_gnn                  |         5 |    929.992 |         1.401 |             0.009 |               1 |      350.819 |  14.412 |           0.758 |
+| random:10x10:50:20000      |     0   | ppo_gnn_no_machine_edges |         5 |    923.46  |         1.391 |             0.013 |               1 |      285.885 |  13.57  |           1.133 |
+| random:10x10:50:20000      |     0   | ppo_mlp                  |         5 |    911.608 |         1.374 |             0.016 |               1 |      146.95  |  12.164 |           1.311 |
+| random:10x10:50:20000      |     0   | random                   |         1 |   1634.42  |         2.463 |           nan     |               1 |       15.675 | 101.129 |         nan     |
+| random:10x10:50:20000      |     0   | spt                      |         1 |    987.66  |         1.489 |           nan     |               1 |       15.637 |  21.519 |         nan     |
+| random:10x10:50:20000      |     0.1 | cr                       |         1 |   1026.6   |         1.549 |           nan     |               1 |       16.922 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | fifo                     |         1 |    994.884 |         1.501 |           nan     |               1 |       16.061 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | imitation_gnn            |         5 |    916.068 |         1.381 |             0.009 |               1 |      278.411 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | mwkr                     |         1 |    952.637 |         1.437 |           nan     |               1 |       15.889 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | ppo_gnn                  |         5 |    931.419 |         1.403 |             0.014 |               1 |      275.149 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | ppo_gnn_no_machine_edges |         5 |    924.524 |         1.393 |             0.013 |               1 |      238.84  | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | ppo_mlp                  |         5 |    914.667 |         1.379 |             0.015 |               1 |      115.004 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | random                   |         1 |   1634.42  |         2.464 |           nan     |               1 |       15.838 | nan     |         nan     |
+| random:10x10:50:20000      |     0.1 | spt                      |         1 |    995.537 |         1.5   |           nan     |               1 |       15.967 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | cr                       |         1 |   1052.83  |         1.591 |           nan     |               1 |       17.549 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | fifo                     |         1 |   1019.12  |         1.537 |           nan     |               1 |       17.506 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | imitation_gnn            |         5 |    926.612 |         1.396 |             0.009 |               1 |      280.03  | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | mwkr                     |         1 |    959.068 |         1.447 |           nan     |               1 |       17.566 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | ppo_gnn                  |         5 |    937.886 |         1.413 |             0.01  |               1 |      282.244 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | ppo_gnn_no_machine_edges |         5 |    931.422 |         1.404 |             0.015 |               1 |      242.443 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | ppo_mlp                  |         5 |    922.85  |         1.391 |             0.018 |               1 |      120.004 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | random                   |         1 |   1641.08  |         2.474 |           nan     |               1 |       17.324 | nan     |         nan     |
+| random:10x10:50:20000      |     0.2 | spt                      |         1 |   1023.62  |         1.542 |           nan     |               1 |       17.688 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | cr                       |         1 |   1053.93  |         1.59  |           nan     |               1 |       16.894 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | fifo                     |         1 |   1021.16  |         1.543 |           nan     |               1 |       15.212 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | imitation_gnn            |         5 |    940.79  |         1.419 |             0.005 |               1 |      281.172 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | mwkr                     |         1 |    971.832 |         1.466 |           nan     |               1 |       15.293 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | ppo_gnn                  |         5 |    958.258 |         1.444 |             0.011 |               1 |      283.697 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | ppo_gnn_no_machine_edges |         5 |    947.813 |         1.429 |             0.016 |               1 |      242.001 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | ppo_mlp                  |         5 |    939.734 |         1.417 |             0.012 |               1 |      121.239 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | random                   |         1 |   1654.22  |         2.494 |           nan     |               1 |       15.552 | nan     |         nan     |
+| random:10x10:50:20000      |     0.3 | spt                      |         1 |   1031.46  |         1.555 |           nan     |               1 |       15.398 | nan     |         nan     |
+| random:15x15:30:20001      |     0   | cpsat                    |         1 |   1213.8   |         1.258 |           nan     |               1 |    28557.7   |   0     |         nan     |
+| random:15x15:30:20001      |     0   | cr                       |         1 |   1564.07  |         1.621 |           nan     |               1 |       45.798 |  28.814 |         nan     |
+| random:15x15:30:20001      |     0   | fifo                     |         1 |   1531.77  |         1.586 |           nan     |               1 |       43.28  |  26.223 |         nan     |
+| random:15x15:30:20001      |     0   | imitation_gnn            |         5 |   1461.65  |         1.514 |             0.019 |               1 |      899.058 |  20.38  |           1.52  |
+| random:15x15:30:20001      |     0   | mwkr                     |         1 |   1439.17  |         1.492 |           nan     |               1 |       43.044 |  18.572 |         nan     |
+| random:15x15:30:20001      |     0   | ppo_gnn                  |         5 |   1465.45  |         1.519 |             0.013 |               1 |      887.415 |  20.754 |           1.072 |
+| random:15x15:30:20001      |     0   | ppo_gnn_no_machine_edges |         5 |   1442.01  |         1.494 |             0.017 |               1 |      696.113 |  18.806 |           1.352 |
+| random:15x15:30:20001      |     0   | ppo_mlp                  |         5 |   1419.73  |         1.471 |             0.028 |               1 |      339.439 |  16.956 |           2.219 |
+| random:15x15:30:20001      |     0   | random                   |         1 |   2585.87  |         2.684 |           nan     |               1 |       42.164 | 113.292 |         nan     |
+| random:15x15:30:20001      |     0   | spt                      |         1 |   1536.8   |         1.591 |           nan     |               1 |       43.639 |  26.618 |         nan     |
+| random:20x20:20:20002      |     0   | cpsat                    |         1 |   1655.7   |         1.319 |           nan     |               1 |    60008.8   |   0     |         nan     |
+| random:20x20:20:20002      |     0   | cr                       |         1 |   2100.75  |         1.674 |           nan     |               1 |       75.195 |  26.945 |         nan     |
+| random:20x20:20:20002      |     0   | fifo                     |         1 |   2021.55  |         1.61  |           nan     |               1 |       71.004 |  22.114 |         nan     |
+| random:20x20:20:20002      |     0   | imitation_gnn            |         5 |   2060.11  |         1.641 |             0.023 |               1 |     3896.82  |  24.415 |           1.684 |
+| random:20x20:20:20002      |     0   | mwkr                     |         1 |   1887.9   |         1.504 |           nan     |               1 |       70.47  |  14.059 |         nan     |
+| random:20x20:20:20002      |     0   | ppo_gnn                  |         5 |   2015.52  |         1.605 |             0.04  |               1 |     3387.17  |  21.74  |           3.013 |
+| random:20x20:20:20002      |     0   | ppo_gnn_no_machine_edges |         5 |   1978.86  |         1.576 |             0.026 |               1 |     2800.12  |  19.548 |           1.943 |
+| random:20x20:20:20002      |     0   | ppo_mlp                  |         5 |   1933.77  |         1.54  |             0.041 |               1 |     1261.43  |  16.818 |           3.112 |
+| random:20x20:20:20002      |     0   | random                   |         1 |   3742.15  |         2.98  |           nan     |               1 |       68.508 | 126.046 |         nan     |
+| random:20x20:20:20002      |     0   | spt                      |         1 |   2054.25  |         1.636 |           nan     |               1 |       69.87  |  24.021 |         nan     |
+| random:6x10:30:20003       |     0   | cpsat                    |         1 |    703.267 |         1.13  |           nan     |               1 |       89.677 |   0     |         nan     |
+| random:6x10:30:20003       |     0   | cr                       |         1 |    798.7   |         1.284 |           nan     |               1 |       30.552 |  13.526 |         nan     |
+| random:6x10:30:20003       |     0   | fifo                     |         1 |    805.567 |         1.294 |           nan     |               1 |       28.733 |  14.631 |         nan     |
+| random:6x10:30:20003       |     0   | imitation_gnn            |         5 |    771.48  |         1.24  |             0.012 |               1 |   191150     |   9.694 |           1.027 |
+| random:6x10:30:20003       |     0   | mwkr                     |         1 |    774.833 |         1.244 |           nan     |               1 |       31.406 |  10.122 |         nan     |
+| random:6x10:30:20003       |     0   | ppo_gnn                  |         5 |    759.167 |         1.219 |             0.019 |               1 |      457.524 |   7.876 |           1.696 |
+| random:6x10:30:20003       |     0   | ppo_gnn_no_machine_edges |         5 |    751.433 |         1.207 |             0.007 |               1 |      282.235 |   6.777 |           0.68  |
+| random:6x10:30:20003       |     0   | ppo_mlp                  |         5 |    747.947 |         1.202 |             0.016 |               1 |      140.73  |   6.317 |           1.405 |
+| random:6x10:30:20003       |     0   | random                   |         1 |   1226.8   |         1.976 |           nan     |               1 |       28.009 |  75.107 |         nan     |
+| random:6x10:30:20003       |     0   | spt                      |         1 |    803.1   |         1.289 |           nan     |               1 |       28.242 |  14.036 |         nan     |
+| random:6x6:20:10000        |     0   | cpsat                    |         1 |    500.4   |         1.246 |           nan     |               1 |       15.331 |   0     |         nan     |
+| random:6x6:20:10000        |     0   | cr                       |         1 |    578.3   |         1.444 |           nan     |               1 |        6.595 |  16.027 |         nan     |
+| random:6x6:20:10000        |     0   | fifo                     |         1 |    572.3   |         1.428 |           nan     |               1 |        6.177 |  14.795 |         nan     |
+| random:6x6:20:10000        |     0   | mwkr                     |         1 |    556.55  |         1.394 |           nan     |               1 |        6.365 |  11.645 |         nan     |
+| random:6x6:20:10000        |     0   | ppo_gnn                  |         1 |    534.7   |         1.331 |           nan     |               1 |      101.741 |   6.831 |         nan     |
+| random:6x6:20:10000        |     0   | random                   |         1 |    869     |         2.159 |           nan     |               1 |        5.675 |  74.744 |         nan     |
+| random:6x6:20:10000        |     0   | spt                      |         1 |    576.85  |         1.437 |           nan     |               1 |        5.893 |  15.72  |         nan     |

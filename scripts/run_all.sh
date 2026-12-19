@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Full experiment suite (5 seeds). Expect several hours on a laptop CPU; use a GPU for training if available.
-# Usage: bash scripts/run_all.sh            (set SEEDS="0 1" for a quicker pass)
+# Full experiment suite (5 seeds). Resumable: finished training runs are skipped on re-run.
+# Usage: SEEDS="0 1 2 3 4" bash scripts/run_all.sh
 set -euo pipefail
 SEEDS=${SEEDS:-"0 1 2 3 4"}
 mkdir -p results
@@ -8,9 +8,14 @@ mkdir -p results
 echo "== 1. training (identical budget for every learned method) =="
 for s in $SEEDS; do
   for cfg in ppo_gnn ppo_mlp ppo_gnn_no_machine_edges; do
-    python scripts/train.py --config configs/$cfg.yaml --seed "$s"
+    if [ ! -f runs/$cfg/seed$s/last.pt ]; then
+      python scripts/train.py --config configs/$cfg.yaml --seed "$s"
+    fi
   done
-  python scripts/train_imitation.py --config configs/imitation_gnn.yaml --seed "$s"
+  if [ ! -f runs/imitation_gnn/seed$s/DONE ]; then
+    python scripts/train_imitation.py --config configs/imitation_gnn.yaml --seed "$s"
+    touch runs/imitation_gnn/seed$s/DONE
+  fi
 done
 
 CKPTS=""
@@ -30,11 +35,11 @@ evaluate () {  # name  set  cpsat_time  [extra args]
 }
 
 echo "== 3. evaluation =="
-evaluate in_dist_10x10   "random:10x10:50:20000" 10          # in-distribution test set
-evaluate gen_15x15       "random:15x15:30:20001" 30          # unseen size
-evaluate gen_20x20       "random:20x20:20:20002" 60          # unseen size
-evaluate gen_6x10        "random:6x10:30:20003"  10          # unseen aspect ratio
-for sigma in 0.1 0.2 0.3; do                                   # robustness: processing-time noise
+evaluate in_dist_10x10   "random:10x10:50:20000" 10
+evaluate gen_15x15       "random:15x15:30:20001" 30
+evaluate gen_20x20       "random:20x20:20:20002" 60
+evaluate gen_6x10        "random:6x10:30:20003"  10
+for sigma in 0.1 0.2 0.3; do
   python scripts/evaluate.py --set "random:10x10:50:20000" --methods fifo spt mwkr cr random \
       --ckpt $CKPTS --noise "$sigma" --out "results/noise_${sigma}.json"
 done

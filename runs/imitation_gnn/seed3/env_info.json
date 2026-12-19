@@ -1,0 +1,8 @@
+{
+  "python": "3.12.9",
+  "torch": "2.14.1+cu126",
+  "numpy": "2.5.5",
+  "platform": "Windows-10-10.0.21996-SP0",
+  "cuda": true,
+  "gpu": "Quadro P2000"
+}

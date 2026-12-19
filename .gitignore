@@ -6,11 +6,8 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 # experiment outputs (keep small final results by removing these lines if you want them tracked)
-runs/
+runs/**/tb/
 data/cache/
 data/benchmarks/
-results/*.json
-results/*.csv
-results/*.png
 !results/.gitkeep
 .DS_Store

@@ -1,0 +1,32 @@
+device: auto
+env:
+  noise: 0.0
+  train_sizes:
+  - - 6
+    - 6
+  - - 8
+    - 8
+  val_sizes:
+  - - 6
+    - 6
+  - - 10
+    - 10
+eval:
+  every: 1
+  n_val: 20
+  val_seed: 10000
+imitation:
+  cpsat_time: 5
+  cpsat_workers: 1
+  epochs: 30
+  lr: 0.0005
+  minibatch: 256
+  n_instances: 300
+  parallel_jobs: 4
+model:
+  encoder: gnn
+  hidden: 64
+  layers: 3
+  use_machine_edges: true
+name: imitation_gnn
+seed: 2
