@@ -87,3 +87,17 @@ def test_reduced_feature_set_and_backward_compat():
     new(collate([red]))
     res, _ = rollout(new, [inst], "cpu", greedy=True)   # rollout must build envs with the model's feature set
     assert res[0]["feasible"]
+
+
+def test_sum_aggregation_option_defaults_to_mean_and_is_finite_on_large_graphs():
+    cfg = {"encoder": "gnn", "hidden": 16, "layers": 2, "feature_set": "reduced"}
+    assert build_policy(cfg).aggregation == "mean"        # old configs / checkpoints keep the main-experiment behaviour
+    torch.manual_seed(0)
+    mean_m = build_policy(cfg).eval()
+    sum_m = build_policy({**cfg, "aggregation": "sum"}).eval()
+    sum_m.load_state_dict(mean_m.state_dict())
+    inst = load_set("random:20x20:1:4")[0]
+    obs = JobShopEnv(instance=inst, feature_set="reduced").reset(seed=0)[0]
+    lm, _ = mean_m(collate([obs])); ls, vs = sum_m(collate([obs]))
+    assert not torch.allclose(lm, ls)
+    assert torch.isfinite(ls[obs["mask"][None]]).all() and torch.isfinite(vs).all()

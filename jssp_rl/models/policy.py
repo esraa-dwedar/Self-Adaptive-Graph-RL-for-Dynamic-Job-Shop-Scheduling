@@ -6,6 +6,7 @@
 * ``encoder="mlp"`` : node-wise MLP on the same features, NO message passing. This is the
                       "RL without GNN" baseline / ablation. Everything else (pointer head, critic,
                       PPO, features) is identical, so the comparison is controlled.
+* ``aggregation="sum"`` replaces the per-relation neighbour mean by a sum (default "mean").
 * ``use_machine_edges=False`` drops the machine-sharing edges (ablation of the disjunctive arcs).
 """
 from __future__ import annotations
@@ -49,8 +50,11 @@ class RelGNNLayer(nn.Module):
 
 class ActorCritic(nn.Module):
     def __init__(self, encoder: str = "gnn", hidden: int = 64, layers: int = 3,
-                 use_machine_edges: bool = True, feature_set: str = "full"):
+                 use_machine_edges: bool = True, feature_set: str = "full",
+                 aggregation: str = "mean"):
         super().__init__()
+        assert aggregation in ("mean", "sum")
+        self.aggregation = aggregation
         self.feature_set = feature_set
         in_dim = feature_dim(feature_set)
         assert encoder in ("gnn", "mlp")
@@ -73,7 +77,11 @@ class ActorCritic(nn.Module):
                 sel = b.edge_type == t
             src, dst = b.edge_index[0][sel], b.edge_index[1][sel]
             deg = torch.zeros(b.x.shape[0], device=b.x.device).index_add_(0, dst, torch.ones_like(dst, dtype=torch.float))
-            rels.append((src, dst, 1.0 / deg.clamp(min=1.0)))
+            # "mean": divide by in-degree (size-independent scale, the main experiment's setting).
+            # "sum": plain sum over neighbours (can count/accumulate, e.g. total remaining work; the scale
+            # grows with the number of neighbours, which LayerNorm in each layer must absorb).
+            inv = torch.ones_like(deg) if self.aggregation == "sum" else 1.0 / deg.clamp(min=1.0)
+            rels.append((src, dst, inv))
         return rels
 
     def encode(self, b: GraphBatch) -> torch.Tensor:
@@ -103,4 +111,5 @@ class ActorCritic(nn.Module):
 def build_policy(cfg: dict) -> ActorCritic:
     return ActorCritic(encoder=cfg.get("encoder", "gnn"), hidden=cfg.get("hidden", 64),
                        layers=cfg.get("layers", 3), use_machine_edges=cfg.get("use_machine_edges", True),
-                       feature_set=cfg.get("feature_set", "full"))
+                       feature_set=cfg.get("feature_set", "full"),
+                       aggregation=cfg.get("aggregation", "mean"))

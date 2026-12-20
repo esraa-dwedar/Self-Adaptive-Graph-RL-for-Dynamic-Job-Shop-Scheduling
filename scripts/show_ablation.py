@@ -1,9 +1,12 @@
 #!/usr/bin/env python
 """Print the four models of interest (full vs reduced features) from the combined table."""
+import sys
+
 import pandas as pd
 
-df = pd.read_csv("results/summary_table_ablation.csv")
-keep = ["ppo_gnn", "ppo_mlp", "ppo_gnn_reduced", "ppo_mlp_reduced", "mwkr", "cpsat"]
+path = sys.argv[1] if len(sys.argv) > 1 else "results/summary_table_ablation.csv"
+df = pd.read_csv(path)
+keep = ["ppo_gnn", "ppo_mlp", "ppo_gnn_reduced", "ppo_mlp_reduced", "ppo_gnn_reduced_sum", "mwkr", "cpsat"]
 df = df[df.method.isin(keep)].copy()
 df["method"] = pd.Categorical(df.method, categories=keep, ordered=True)
 df = df.sort_values(["set", "noise", "method"])

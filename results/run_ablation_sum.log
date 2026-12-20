@@ -1,0 +1,270 @@
+== 1. training ==
+[update    1] train 2.3776  val   ent 1.916  5s
+[update   10] train 1.7699  val 1.4034  ent 1.786  32s
+[update   20] train 1.6724  val 1.4103  ent 1.628  62s
+[update   30] train 1.4974  val 1.4089  ent 1.445  96s
+[update   40] train 1.4089  val 1.4083  ent 1.202  127s
+[update   50] train 1.5290  val 1.3995  ent 1.435  163s
+[update   60] train 1.5180  val 1.3968  ent 1.254  201s
+[update   70] train 1.4267  val 1.393  ent 1.158  233s
+[update   80] train 1.4506  val 1.3925  ent 1.124  262s
+[update   90] train 1.4104  val 1.401  ent 1.219  296s
+[update  100] train 1.4620  val 1.4062  ent 1.123  327s
+[update  110] train 1.5069  val 1.4002  ent 1.121  361s
+[update  120] train 1.4649  val 1.3919  ent 1.167  390s
+[update  130] train 1.4939  val 1.4163  ent 1.252  418s
+[update  140] train 1.4669  val 1.393  ent 1.201  449s
+[update  150] train 1.4168  val 1.4013  ent 1.242  481s
+[update  160] train 1.5417  val 1.3924  ent 1.341  513s
+[update  170] train 1.4605  val 1.3973  ent 1.159  545s
+[update  180] train 1.4363  val 1.3829  ent 1.096  581s
+[update  190] train 1.4216  val 1.3997  ent 1.243  616s
+[update  200] train 1.4030  val 1.4182  ent 1.001  651s
+[update  210] train 1.4503  val 1.403  ent 0.913  682s
+[update  220] train 1.4235  val 1.4156  ent 1.036  711s
+[update  230] train 1.3755  val 1.3999  ent 0.885  742s
+[update  240] train 1.4264  val 1.41  ent 0.803  772s
+[update  250] train 1.4265  val 1.4007  ent 0.991  806s
+[update  260] train 1.4346  val 1.4022  ent 0.872  837s
+[update  270] train 1.4070  val 1.4046  ent 0.826  870s
+[update  280] train 1.4009  val 1.3799  ent 0.963  901s
+[update  290] train 1.4460  val 1.3846  ent 1.096  931s
+[update  300] train 1.4015  val 1.3834  ent 1.003  963s
+[update  310] train 1.4057  val 1.4028  ent 0.981  992s
+[update  320] train 1.3947  val 1.3944  ent 0.851  1021s
+[update  330] train 1.4001  val 1.396  ent 1.052  1053s
+[update  340] train 1.4458  val 1.3944  ent 1.178  1084s
+[update  350] train 1.4775  val 1.3997  ent 1.135  1116s
+[update  360] train 1.4170  val 1.3826  ent 1.064  1146s
+[update  370] train 1.3871  val 1.3983  ent 1.083  1177s
+[update  380] train 1.3624  val 1.3831  ent 1.036  1209s
+[update  390] train 1.4300  val 1.3783  ent 0.976  1239s
+[update  400] train 1.4807  val 1.401  ent 1.204  1271s
+done. best validation makespan/L0 = 1.3783  -> runs\ppo_gnn_reduced_sum\seed0/best.pt
+[update    1] train 2.1680  val   ent 1.858  4s
+[update   10] train 1.6717  val 1.425  ent 1.858  32s
+[update   20] train 1.6351  val 1.468  ent 1.588  63s
+[update   30] train 1.4595  val 1.4585  ent 1.421  99s
+[update   40] train 1.5373  val 1.4403  ent 1.335  135s
+[update   50] train 1.5111  val 1.4297  ent 1.316  168s
+[update   60] train 1.4226  val 1.4255  ent 1.256  199s
+[update   70] train 1.4667  val 1.407  ent 1.342  230s
+[update   80] train 1.4479  val 1.4027  ent 1.265  261s
+[update   90] train 1.5041  val 1.4033  ent 1.196  293s
+[update  100] train 1.3926  val 1.4289  ent 1.110  326s
+[update  110] train 1.4112  val 1.4287  ent 1.147  363s
+[update  120] train 1.4950  val 1.4137  ent 1.025  398s
+[update  130] train 1.5184  val 1.429  ent 1.137  435s
+[update  140] train 1.4135  val 1.4164  ent 1.005  470s
+[update  150] train 1.4579  val 1.4205  ent 0.962  507s
+[update  160] train 1.3699  val 1.3933  ent 0.953  542s
+[update  170] train 1.3989  val 1.4384  ent 0.982  577s
+[update  180] train 1.4486  val 1.4009  ent 0.975  611s
+[update  190] train 1.4084  val 1.3778  ent 0.981  647s
+[update  200] train 1.4179  val 1.3814  ent 1.092  682s
+[update  210] train 1.3543  val 1.4042  ent 0.951  718s
+[update  220] train 1.4730  val 1.4049  ent 0.948  751s
+[update  230] train 1.4080  val 1.3993  ent 1.124  785s
+[update  240] train 1.4992  val 1.4178  ent 1.291  822s
+[update  250] train 1.4355  val 1.4244  ent 1.334  858s
+[update  260] train 1.4438  val 1.3953  ent 1.151  883s
+[update  270] train 1.4959  val 1.4258  ent 1.201  907s
+[update  280] train 1.4787  val 1.4027  ent 1.123  930s
+[update  290] train 1.4576  val 1.417  ent 1.135  955s
+[update  300] train 1.3933  val 1.4155  ent 0.931  978s
+[update  310] train 1.3597  val 1.3973  ent 0.840  1001s
+[update  320] train 1.4660  val 1.4105  ent 1.177  1025s
+[update  330] train 1.4879  val 1.4108  ent 1.199  1047s
+[update  340] train 1.3851  val 1.4101  ent 0.944  1069s
+[update  350] train 1.4373  val 1.4193  ent 0.975  1093s
+[update  360] train 1.4535  val 1.4137  ent 0.843  1117s
+[update  370] train 1.4231  val 1.3945  ent 1.133  1143s
+[update  380] train 1.4057  val 1.3892  ent 1.108  1166s
+[update  390] train 1.3371  val 1.3941  ent 1.043  1190s
+[update  400] train 1.4028  val 1.3882  ent 1.045  1213s
+done. best validation makespan/L0 = 1.3778  -> runs\ppo_gnn_reduced_sum\seed1/best.pt
+[update    1] train 2.2125  val   ent 1.855  3s
+[update   10] train 1.7747  val 1.5059  ent 1.822  25s
+[update   20] train 1.5706  val 1.4071  ent 1.648  47s
+[update   30] train 1.4710  val 1.4082  ent 1.501  72s
+[update   40] train 1.5046  val 1.4041  ent 1.515  96s
+[update   50] train 1.4351  val 1.411  ent 1.456  120s
+[update   60] train 1.4361  val 1.4115  ent 1.326  143s
+[update   70] train 1.4654  val 1.4112  ent 1.396  166s
+[update   80] train 1.4602  val 1.3918  ent 1.354  190s
+[update   90] train 1.4360  val 1.4037  ent 1.268  212s
+[update  100] train 1.4673  val 1.4397  ent 1.214  235s
+[update  110] train 1.4291  val 1.4011  ent 1.275  258s
+[update  120] train 1.4006  val 1.4117  ent 1.305  281s
+[update  130] train 1.4977  val 1.3957  ent 1.344  303s
+[update  140] train 1.4721  val 1.4324  ent 1.289  326s
+[update  150] train 1.4133  val 1.4245  ent 1.096  348s
+[update  160] train 1.4830  val 1.4273  ent 1.047  370s
+[update  170] train 1.4948  val 1.4105  ent 1.214  395s
+[update  180] train 1.4280  val 1.3986  ent 1.338  418s
+[update  190] train 1.5281  val 1.3998  ent 1.291  441s
+[update  200] train 1.4346  val 1.417  ent 1.228  464s
+[update  210] train 1.5128  val 1.4171  ent 1.146  487s
+[update  220] train 1.3873  val 1.4004  ent 1.268  509s
+[update  230] train 1.4075  val 1.4028  ent 1.236  533s
+[update  240] train 1.4778  val 1.4076  ent 1.139  557s
+[update  250] train 1.4163  val 1.3845  ent 1.083  582s
+[update  260] train 1.3765  val 1.377  ent 1.092  603s
+[update  270] train 1.3985  val 1.3863  ent 1.372  626s
+[update  280] train 1.3831  val 1.4091  ent 0.913  650s
+[update  290] train 1.4061  val 1.4116  ent 1.221  673s
+[update  300] train 1.4386  val 1.4233  ent 1.064  694s
+[update  310] train 1.4450  val 1.409  ent 1.134  716s
+[update  320] train 1.4458  val 1.3992  ent 1.175  738s
+[update  330] train 1.4830  val 1.4042  ent 1.254  763s
+[update  340] train 1.3963  val 1.4104  ent 1.218  787s
+[update  350] train 1.4969  val 1.4126  ent 1.260  809s
+[update  360] train 1.4088  val 1.4344  ent 1.063  832s
+[update  370] train 1.4310  val 1.3846  ent 1.172  854s
+[update  380] train 1.4532  val 1.3963  ent 1.177  875s
+[update  390] train 1.4336  val 1.3903  ent 1.162  896s
+[update  400] train 1.4166  val 1.4071  ent 1.237  918s
+done. best validation makespan/L0 = 1.3770  -> runs\ppo_gnn_reduced_sum\seed2/best.pt
+[update    1] train 2.3326  val   ent 1.925  3s
+[update   10] train 1.8292  val 1.5362  ent 1.778  24s
+[update   20] train 1.6065  val 1.4552  ent 1.593  46s
+[update   30] train 1.5225  val 1.5534  ent 1.367  67s
+[update   40] train 1.5666  val 1.5095  ent 1.317  89s
+[update   50] train 1.5047  val 1.5081  ent 1.209  110s
+[update   60] train 1.5688  val 1.5112  ent 1.266  133s
+[update   70] train 1.5353  val 1.4451  ent 1.419  156s
+[update   80] train 1.4885  val 1.4141  ent 1.165  177s
+[update   90] train 1.5082  val 1.4136  ent 1.274  198s
+[update  100] train 1.4233  val 1.4297  ent 1.150  221s
+[update  110] train 1.4402  val 1.4211  ent 1.199  243s
+[update  120] train 1.3980  val 1.3896  ent 1.145  265s
+[update  130] train 1.4218  val 1.4127  ent 1.099  286s
+[update  140] train 1.4195  val 1.3919  ent 1.104  309s
+[update  150] train 1.4284  val 1.4182  ent 0.913  329s
+[update  160] train 1.4105  val 1.4441  ent 0.940  351s
+[update  170] train 1.4101  val 1.4277  ent 0.915  374s
+[update  180] train 1.4416  val 1.4108  ent 1.073  397s
+[update  190] train 1.4757  val 1.3935  ent 1.129  418s
+[update  200] train 1.3807  val 1.3996  ent 1.023  439s
+[update  210] train 1.3938  val 1.3853  ent 1.057  461s
+[update  220] train 1.4041  val 1.405  ent 1.143  483s
+[update  230] train 1.4938  val 1.42  ent 1.133  505s
+[update  240] train 1.4370  val 1.4295  ent 0.958  527s
+[update  250] train 1.4241  val 1.4083  ent 0.864  550s
+[update  260] train 1.4012  val 1.4041  ent 0.885  573s
+[update  270] train 1.4131  val 1.4237  ent 0.979  595s
+[update  280] train 1.5044  val 1.4479  ent 1.092  619s
+[update  290] train 1.4219  val 1.4261  ent 0.932  641s
+[update  300] train 1.3568  val 1.4166  ent 0.972  662s
+[update  310] train 1.4309  val 1.3925  ent 1.206  686s
+[update  320] train 1.4343  val 1.389  ent 1.086  709s
+[update  330] train 1.4289  val 1.3956  ent 1.093  732s
+[update  340] train 1.4115  val 1.3886  ent 0.936  754s
+[update  350] train 1.4200  val 1.3894  ent 1.031  776s
+[update  360] train 1.4536  val 1.3812  ent 1.247  799s
+[update  370] train 1.3642  val 1.3991  ent 0.908  821s
+[update  380] train 1.4684  val 1.4015  ent 1.157  843s
+[update  390] train 1.4377  val 1.3993  ent 1.093  865s
+[update  400] train 1.4070  val 1.4136  ent 1.115  887s
+done. best validation makespan/L0 = 1.3812  -> runs\ppo_gnn_reduced_sum\seed3/best.pt
+[update    1] train 2.4187  val   ent 1.802  2s
+[update   10] train 1.8494  val 1.4219  ent 1.749  23s
+[update   20] train 1.6412  val 1.4164  ent 1.672  47s
+[update   30] train 1.4889  val 1.3949  ent 1.570  68s
+[update   40] train 1.4857  val 1.4042  ent 1.408  90s
+[update   50] train 1.4065  val 1.4199  ent 1.368  112s
+[update   60] train 1.5079  val 1.4067  ent 1.223  135s
+[update   70] train 1.4185  val 1.3923  ent 1.206  158s
+[update   80] train 1.4746  val 1.3867  ent 1.184  180s
+[update   90] train 1.4181  val 1.3846  ent 0.879  202s
+[update  100] train 1.4133  val 1.3872  ent 1.039  226s
+[update  110] train 1.4578  val 1.3786  ent 1.136  248s
+[update  120] train 1.4058  val 1.3741  ent 1.017  269s
+[update  130] train 1.4938  val 1.388  ent 1.120  291s
+[update  140] train 1.4311  val 1.3971  ent 1.048  313s
+[update  150] train 1.4166  val 1.3829  ent 1.094  336s
+[update  160] train 1.4198  val 1.4056  ent 0.929  357s
+[update  170] train 1.4472  val 1.3833  ent 1.069  379s
+[update  180] train 1.4327  val 1.3752  ent 1.185  400s
+[update  190] train 1.3714  val 1.3844  ent 0.997  422s
+[update  200] train 1.5039  val 1.3888  ent 1.095  443s
+[update  210] train 1.3896  val 1.3868  ent 1.157  465s
+[update  220] train 1.4713  val 1.3668  ent 1.238  487s
+[update  230] train 1.4436  val 1.384  ent 1.246  510s
+[update  240] train 1.3963  val 1.4033  ent 1.075  532s
+[update  250] train 1.5056  val 1.3928  ent 1.322  555s
+[update  260] train 1.4618  val 1.3996  ent 1.232  576s
+[update  270] train 1.4721  val 1.3978  ent 1.164  599s
+[update  280] train 1.4533  val 1.386  ent 1.075  622s
+[update  290] train 1.3717  val 1.3875  ent 0.956  643s
+[update  300] train 1.4120  val 1.3879  ent 1.079  666s
+[update  310] train 1.4054  val 1.3945  ent 1.060  688s
+[update  320] train 1.4356  val 1.3836  ent 1.241  712s
+[update  330] train 1.4144  val 1.3914  ent 1.012  733s
+[update  340] train 1.3423  val 1.3931  ent 1.018  755s
+[update  350] train 1.4005  val 1.3945  ent 1.002  778s
+[update  360] train 1.3816  val 1.395  ent 0.601  799s
+[update  370] train 1.3685  val 1.3981  ent 0.966  823s
+[update  380] train 1.4368  val 1.4045  ent 1.009  845s
+[update  390] train 1.3742  val 1.4057  ent 0.981  867s
+[update  400] train 1.3827  val 1.3954  ent 1.002  890s
+done. best validation makespan/L0 = 1.3668  -> runs\ppo_gnn_reduced_sum\seed4/best.pt
+== 2. evaluation (same instance sets/seeds as before; rules and CP-SAT are not re-run) ==
+50 instances from 'random:10x10:50:20000', noise=0.0
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 250 rows -> results/abl2_in_dist_10x10.json
+30 instances from 'random:15x15:30:20001', noise=0.0
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 150 rows -> results/abl2_gen_15x15.json
+20 instances from 'random:20x20:20:20002', noise=0.0
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 100 rows -> results/abl2_gen_20x20.json
+30 instances from 'random:6x10:30:20003', noise=0.0
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 150 rows -> results/abl2_gen_6x10.json
+50 instances from 'random:10x10:50:20000', noise=0.1
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 250 rows -> results/abl2_noise_0.1.json
+50 instances from 'random:10x10:50:20000', noise=0.2
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 250 rows -> results/abl2_noise_0.2.json
+50 instances from 'random:10x10:50:20000', noise=0.3
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 250 rows -> results/abl2_noise_0.3.json
+6 instances from 'glob:data/benchmarks/*.txt', noise=0.0
+  finished ppo_gnn_reduced_sum (seed 0)
+  finished ppo_gnn_reduced_sum (seed 1)
+  finished ppo_gnn_reduced_sum (seed 2)
+  finished ppo_gnn_reduced_sum (seed 3)
+  finished ppo_gnn_reduced_sum (seed 4)
+wrote 30 rows -> results/abl2_benchmarks.json
+== 3. combined table (main + reduced-feature ablation + sum-aggregation) -> NEW files ==
+done -> results/summary_table_ablation_sum.md  (view with: python scripts/show_ablation.py results/summary_table_ablation_sum.csv)
